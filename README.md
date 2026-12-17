@@ -1,5 +1,7 @@
 # Pathways Atlas
 
-Independent, synthetic-only concept demo for a cradle-to-career data tool. Open `index.html` or serve the repository as static GitHub Pages. No server, build tooling, network calls from the dashboard, cookies, storage or credentials are required.
+Independent, synthetic-only cradle-to-career concept. The public [demo](https://pauldotdev.github.io/pathways-atlas/) has four views: school comparisons, a local CSV validation lab, an AWS migration simulator, and an EPC pilot and handoff guide. No real student records, credentials, telemetry, or live AWS connections are included.
 
-Try filtering the outcome explorer, then open **Data test lab**. The clean example replaces the view for this tab; the invalid example preserves the last valid view; the small-cohort example hides a rate. Reset restores the built-in dataset. Only fictional aggregate counts are supported; never enter private or student-level data. Built-in raw counts are synthetic and can be inspected in source. Production deployments must apply verified disclosure controls and secondary suppression before data reaches a browser. Display gating here is illustrative, not a privacy boundary.
+Northfield High School and Rochester John Marshall High School are proposed pilot candidates, not participating schools. All values shown apply to fictional school labels only. Production data must be approved and disclosure-controlled upstream, including secondary suppression. The demo deliberately does not reproduce production disclosure controls.
+
+Run locally by opening `index.html`. The site is self-contained; the Manrope and Outfit web fonts are embedded with accompanying SIL Open Font License notices. The production flow described is proposed, not provisioned: EventBridge → S3 → Step Functions/Python → RDS PostgreSQL → read-only API. Use the handoff section to download a sample CSV and operational checklist.
