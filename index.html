@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Pathways Atlas | Student Outcomes Demo</title>
+<style>
+:root{--ink:#152e28;--muted:#4d655d;--pine:#123c32;--jade:#087960;--ochre:#a34b1c;--paper:#f4f6ef;--line:#d8e1d9;--white:#fff;--r:24px}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}h1,h2,p{margin:0}h1,h2{line-height:1.12}h1{font:700 clamp(2.5rem,6vw,5.4rem)/.99 Georgia,serif;letter-spacing:-.06em;max-width:13ch}h2{font:700 clamp(1.45rem,3vw,2.1rem)/1.16 Georgia,serif;letter-spacing:-.025em}button,select,textarea{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #ac631e;outline-offset:3px}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.mast{background:#112f28;color:#fff}.mast .wrap{min-height:69px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}.brand svg{width:27px}.pill{border:1px solid #b8d9b7;border-radius:999px;color:#d9efd3;font-size:.73rem;font-weight:800;letter-spacing:.12em;padding:7px 12px;text-transform:uppercase}.hero{position:relative;overflow:hidden;background:linear-gradient(116deg,#163e34,#1d5946);color:#fff;padding:57px 0 65px}.hero p:not(.kicker){max-width:51ch;color:#e1efdf;margin-top:18px}.hero .wrap{position:relative;z-index:1}.hero-art{position:absolute;inset:auto -2% -15% auto;width:60%;height:120%;color:#aadeae;opacity:.39;pointer-events:none}.kicker{font-size:.74rem;letter-spacing:.18em;font-weight:850;text-transform:uppercase;margin-bottom:13px;color:var(--jade)}.hero .kicker{color:#c4e9c0}.tabs{display:flex;gap:9px;margin:24px 0}.tabs button,.action{border:1px solid #b8cbc0;background:white;color:var(--pine);font-weight:750;border-radius:999px;padding:9px 17px}.tabs button[aria-pressed="true"],.action.primary{background:var(--pine);color:white;border-color:var(--pine)}.action:hover,.tabs button:hover{box-shadow:0 0 0 2px #b6d2ba}.panel,.tile{background:white;border:1px solid var(--line);border-radius:var(--r);padding:23px;box-shadow:0 10px 30px #193b2810}.filter{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin-top:17px}.filter label{display:grid;gap:5px;font-weight:700;font-size:.83rem}select,textarea{min-width:0;border:1px solid #b3c6bc;border-radius:12px;color:var(--ink);background:#f7faf6;padding:10px 12px;width:100%}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:17px 0}.tile strong{display:block;font:700 clamp(1.65rem,4vw,3rem)/1.1 Georgia,serif;margin:8px 0;letter-spacing:-.04em}.tile .kicker{margin:0}.muted{font-size:.9rem;color:var(--muted)}.stack{display:grid;gap:18px}.section-head{display:flex;justify-content:space-between;align-items:start;gap:10px;flex-wrap:wrap}.legend{display:flex;gap:16px;flex-wrap:wrap;margin:11px 0 3px;font-size:.83rem;font-weight:700}.legend span:before{content:'';display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--jade);margin-right:6px}.legend span+span:before{background:var(--ochre);border-radius:2px}.chart{width:100%;height:auto;min-height:180px;display:block;overflow:visible}.chart text{font:14px system-ui;fill:var(--muted)}.chart circle,.chart rect{outline:none}.chart circle:focus,.chart rect:focus{stroke:#182e27;stroke-width:4}.tooltip{min-height:1.6em;font-size:.9rem;color:var(--muted)}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}th,td{border-bottom:1px solid var(--line);padding:10px 9px}thead{background:#eff5ed}caption{text-align:left;padding:8px 0;color:var(--muted)}.note{background:#ecf5eb;border-left:4px solid #5a976e;padding:13px 16px;border-radius:0 12px 12px 0;margin:12px 0}.warn{background:#fff0df;border-color:#aa5627}.bad{color:#8b221d}.good{color:#075442}textarea{min-height:174px;font:14px/1.6 ui-monospace,monospace;resize:vertical}.actions{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.result{min-height:42px}.result ul{margin:8px 0;padding-left:22px}footer{padding:36px 0;color:var(--muted);font-size:.86rem}.label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:820}.columns{display:grid;grid-template-columns:1fr 1fr;gap:15px}details{margin-top:13px}summary{cursor:pointer;font-weight:700}.skip{position:absolute;left:10px;top:-80px;background:white;padding:10px;z-index:6}.skip:focus{top:8px}[hidden]{display:none!important}@media(max-width:650px){.wrap{width:calc(100% - 28px)}.hero{padding:43px 0}.hero-art{width:100%;opacity:.17}.filter,.columns{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr);gap:9px}.tile:last-child{grid-column:1/-1}.panel,.tile{padding:15px;border-radius:17px}.tabs button,.action{padding:8px 12px}.mast .pill{font-size:.61rem}.chart text{font-size:20px}}
+</style></head><body>
+<a class="skip" href="#main">Skip to dashboard</a>
+<header class="mast"><div class="wrap"><div class="brand"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M4 22L11 14l6 2 8-11M4 26h22M22 5h3v4" fill="none" stroke="#bee5b0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Pathways Atlas</div><span class="pill">Synthetic data demo</span></div></header>
+<section class="hero"><svg class="hero-art" viewBox="0 0 700 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.1"><path d="M-20 350Q95 205 209 235T410 155T655 78T786-5"/><path d="M-20 373Q95 228 209 258T410 178T655 101T786 18"/><path d="M-20 395Q95 250 209 280T410 200T655 123T786 40"/><path d="M-20 417Q95 272 209 302T410 222T655 145T786 62"/><path d="M-20 439Q95 294 209 324T410 244T655 167T786 84"/><path d="M-20 461Q95 316 209 346T410 266T655 189T786 106"/></g><g fill="currentColor"><circle cx="210" cy="235" r="6"/><circle cx="410" cy="155" r="6"/><circle cx="655" cy="78" r="6"/></g></svg><div class="wrap"><p class="kicker">Cradle-to-career prototype</p><h1>See where student pathways diverge.</h1><p>Compare education outcomes across two fictional communities, then test how the dashboard handles clean, invalid, or small-cohort data.</p></div></section>
+<main class="wrap" id="main">
+<nav class="tabs" aria-label="Dashboard views"><button id="explore-btn" type="button" aria-pressed="true" aria-controls="explore">Explore outcomes</button><button id="lab-btn" type="button" aria-pressed="false" aria-controls="lab">Data test lab</button></nav>
+<section id="explore" aria-labelledby="explore-title">
+<div class="panel"><div class="section-head"><div><p class="kicker">01 / Outcomes</p><h2 id="explore-title">Compare communities</h2></div><span class="label" id="dataset-label">Built-in sample</span></div>
+<div class="filter"><label>Outcome<select id="metric"><option value="grad">Four-year graduation</option><option value="college">Fall college enrollment</option></select></label><label>Cohort year<select id="year"></select></label><label>Student group<select id="group"></select></label></div></div>
+<div class="tiles" id="tiles" aria-live="polite"></div>
+<div class="stack"><section class="panel"><div class="section-head"><h2>Outcome trends</h2><span class="label">Fixed scale · 0–100%</span></div><div class="legend" id="legend"></div><svg id="chart" class="chart" viewBox="0 0 760 260" role="group" aria-labelledby="chart-title"><title id="chart-title">Community outcome trend</title></svg><p class="tooltip" id="point" aria-live="polite">Focus or tap a point to see its value.</p></section>
+<section class="panel"><div class="section-head"><h2>Data behind the chart</h2></div><div class="tablewrap"><table><caption id="table-caption"></caption><thead><tr><th scope="col">Year</th><th scope="col">Community</th><th scope="col">Reported rate</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div><details><summary>Definitions and privacy</summary><p id="definition" class="muted"></p><p class="muted">Rates are calculated from synthetic counts. Cohorts under 10, and cells with fewer than 5 successes or non-successes, are hidden in this demo. The explorer never publishes combined totals or counts. This illustrative rule is not production disclosure control.</p></details></section></div>
+</section>
+<section id="lab" hidden aria-labelledby="lab-title"><div class="panel"><p class="kicker">02 / Sandbox</p><h2 id="lab-title">Test a synthetic data release</h2><p class="note">Enter only fictional, aggregate counts. Do not paste or upload student records, names, IDs, or other personal information. Processing stays in this tab; the page sends no entries to a server and does not save them.</p>
+<div class="columns"><div><label for="csv"><strong>Aggregate CSV</strong></label><p class="muted">Strict format: no quoted fields. Up to 200 rows.</p><div class="actions"><button class="action" id="clean">Clean example</button><button class="action" id="small">Small cohort</button><button class="action" id="invalid">Invalid example</button></div><textarea id="csv" spellcheck="false" autocapitalize="off" maxlength="30000" aria-describedby="csv-help"></textarea><p id="csv-help" class="muted">Use the two demo communities. Choose “Validate & preview” to test the release.</p><div class="actions"><button class="action primary" id="run">Validate & preview</button><button class="action" id="reset">Reset to built-in sample</button></div></div>
+<div><strong>Release report</strong><div id="result" class="result note" role="status" aria-live="polite">Load an example or paste synthetic aggregate data.</div><button class="action" id="open-preview" hidden>Open outcome preview</button><details open><summary>What gets checked?</summary><p class="muted">Exact headers, allowed communities and indicators, valid periods and counts, unique keys, and illustrative small-cell suppression. A failed release leaves the last valid dashboard in place.</p></details></div></div></div></section>
+<footer>Pathways Atlas is an independent concept demo. No official statistics, student records, or organizational endorsement are represented.</footer>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const header='community,year,indicator,group,eligible,achieved';
+const places=['North Cedar','River Bend'];
+const metricNames={grad:'Four-year graduation',college:'Fall college enrollment'};
+const groups=['All students','First-generation','Multilingual learners'];
+const definitions={grad:'Denominator: the simulated adjusted cohort; numerator: students graduating within four years.',college:'Denominator: simulated high school graduates; numerator: those enrolling in college the fall after graduating. This is a different population from the graduation cohort.'};
+function sample(){
+ const out=[];
+ for(let y=2022;y<=2026;y++)for(let a=0;a<2;a++)for(let m=0;m<2;m++)for(let g=0;g<3;g++){
+  const n= g===2&&a===1&&y===2025?8:[284,91,45][g]+(y-2022)*7+a*13-m*12;
+  const rate=(m===0?.80:.53)+(y-2022)*(a===0?.018:.026)+a*(m===0?-.06:.035)-g*.055;
+  out.push({community:places[a],year:y,indicator:m===0?'grad':'college',group:groups[g],eligible:n,achieved:Math.round(n*rate)});
+ } return out;
+}
+function status(r){return !r?'Not reported':r.eligible<10||r.achieved<5||r.eligible-r.achieved<5?'Suppressed':'Reported'}
+function rate(r){return status(r)==='Reported'?100*r.achieved/r.eligible:null}
+const fmt=n=>n===null?'—':n.toFixed(1)+'%';
+function parse(csv){
+ const lines=csv.trim().split(/\r?\n/), errors=[], records=[], keys=new Set();
+ if(lines[0]!==header)return {errors:['Header must match the example exactly. No personal identifier columns are allowed.'],records};
+ if(lines.length<2||lines.length>201)return {errors:['Include 1–200 aggregate rows.'],records};
+ for(let i=1;i<lines.length;i++){
+  const fields=lines[i].split(',').map(x=>x.trim());
+  const [community,y,indicator,group,e,a]=fields;
+  let problem='';
+  if(fields.length!==6||!places.includes(community)||!Object.hasOwn(metricNames,indicator)||!groups.includes(group))problem='Use the supported community, indicator and group values.';
+  else if(!/^20[0-9]{2}$/.test(y)||+y<2020||+y>2035)problem='Cohort year must be 2020–2035.';
+  else if(!/^\d{1,6}$/.test(e)||!/^\d{1,6}$/.test(a)||+a>+e)problem='Counts must be whole numbers, and achieved cannot exceed eligible.';
+  else{
+   const k=[community,y,indicator,group].join('|');
+   if(keys.has(k))problem='Duplicate community, year, indicator and group.';
+   else {keys.add(k);records.push({community,year:+y,indicator,group,eligible:+e,achieved:+a});}
+  }
+  if(problem)errors.push('Row '+(i+1)+': '+problem);
+ }
+ return {errors,records};
+}
+let data=sample();
+function create(tag,parent,text,attrs={}){
+ const e=parent instanceof SVGElement?document.createElementNS('http://www.w3.org/2000/svg',tag):document.createElement(tag);
+ for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
+ if(text!==undefined)e.textContent=text;parent.append(e);return e;
+}
+function options(sel,values,preferred){
+ sel.replaceChildren();for(const v of values)create('option',sel,String(v),{value:v});
+ if(values.map(String).includes(String(preferred)))sel.value=preferred;
+}
+function render(){
+ const metric=$('metric').value;
+ const slice=data.filter(r=>r.indicator===metric);
+ options($('group'),groups.filter(g=>slice.some(r=>r.group===g)),$('group').value);
+ const group=$('group').value, filtered=slice.filter(r=>r.group===group);
+ const years=[...new Set(filtered.map(r=>r.year))].sort((a,b)=>a-b);
+ options($('year'),years.slice().reverse(),$('year').value);
+ const y=+$('year').value;
+ const lookup=(place,year)=>filtered.find(r=>r.community===place&&r.year===year);
+ const rates=places.map(c=>rate(lookup(c,y)));
+ $('definition').textContent=definitions[metric];
+ const tiles=$('tiles');tiles.replaceChildren();
+ function tile(label,value,detail){
+  const box=create('div',tiles,undefined,{class:'tile'});
+  create('p',box,label,{class:'kicker'});create('strong',box,value);create('p',box,detail,{class:'muted'});
+ }
+ for(const [i,c] of places.entries())tile(c,fmt(rates[i]),y?y+' cohort · '+status(lookup(c,y)):'No data for this outcome');
+ const gap=rates.includes(null)?null:rates[0]-rates[1];
+ tile('Difference',gap===null?'—':Math.abs(gap).toFixed(1)+' pp',gap===null?'Both rates must be reportable':Math.abs(gap)<.05?'Same reported rate':(gap>0?places[0]:places[1])+' higher');
+ const rows=$('rows');rows.replaceChildren();
+ $('table-caption').textContent=years.length?(metricNames[metric]+' · '+group+' · selected year '+y):'No rows for this outcome in the current release.';
+ for(const year of years.slice().reverse())for(const c of places){
+  const rec=lookup(c,year), tr=create('tr',rows);
+  if(year===y)tr.style.background='#f0f8ed';
+  for(const val of [year,c,fmt(rate(rec)),status(rec)])create('td',tr,val);
+ }
+ const chart=$('chart');chart.replaceChildren();create('title',chart,'Trend for '+metricNames[metric],{id:'chart-title'});
+ $('legend').replaceChildren();places.forEach(c=>create('span',$('legend'),c));
+ $('point').textContent=years.length?'Focus or tap a point to see its value.':'Switch outcomes or load another dataset.';
+ const x=i=>years.length===1?405:73+i*627/Math.max(1,years.length-1), z=n=>221-1.91*n;
+ for(const t of [0,25,50,75,100]){
+  create('line',chart,undefined,{x1:68,x2:716,y1:z(t),y2:z(t),stroke:'#d8e1d9'});
+  create('text',chart,t+'%',{x:60,y:z(t)+4,'text-anchor':'end'});
+ }
+ years.forEach((v,i)=>{
+  if(years.length<=8||i%Math.ceil(years.length/6)===0||i===years.length-1)
+   create('text',chart,v,{x:x(i),y:249,'text-anchor':'middle','font-weight':v===y?800:400});
+ });
+ places.forEach((c,j)=>{
+  const col=j?'#a34b1c':'#087960';let prev=null;
+  years.forEach((v,i)=>{
+   const rr=rate(lookup(c,v)), xx=x(i);if(rr===null){prev=null;return;}
+   const yy=z(rr);
+   if(prev)create('line',chart,undefined,{x1:prev[0],y1:prev[1],x2:xx,y2:yy,stroke:col,'stroke-width':3,'stroke-dasharray':j?'7 4':'none'});
+   prev=[xx,yy];
+   const label=c+' · '+v+' · '+fmt(rr);
+   const dot=create(j?'rect':'circle',chart,undefined,{...(j?{x:xx-5,y:yy-5,width:10,height:10,rx:1}:{cx:xx,cy:yy,r:5}),fill:col,tabindex:0,role:'button','aria-label':label});
+   const show=()=>$('point').textContent=label;
+   for(const event of ['focus','pointerenter','click'])dot.addEventListener(event,show);
+   dot.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
+  });
+ });
+}
+for(const id of ['metric','year','group'])$(id).addEventListener('change',render);
+function show(lab){
+ $('explore').hidden=lab;$('lab').hidden=!lab;
+ $('explore-btn').setAttribute('aria-pressed',String(!lab));$('lab-btn').setAttribute('aria-pressed',String(lab));
+}
+$('explore-btn').onclick=()=>show(false);$('lab-btn').onclick=()=>show(true);
+const examples={
+ clean:header+'\nNorth Cedar,2025,grad,All students,120,99\nRiver Bend,2025,grad,All students,110,84\nNorth Cedar,2026,grad,All students,125,107\nRiver Bend,2026,grad,All students,117,96\nNorth Cedar,2026,college,All students,106,68\nRiver Bend,2026,college,All students,95,62',
+ small:header+'\nNorth Cedar,2026,grad,Multilingual learners,31,24\nRiver Bend,2026,grad,Multilingual learners,8,6',
+ invalid:header+'\nNorth Cedar,2026,grad,All students,50,55\nRiver Bend,2026,grad,All students,50,41\nRiver Bend,2026,grad,All students,50,40'
+};
+function report(text,errors=[]){
+ const r=$('result');r.replaceChildren();r.className='result note '+(errors.length?'warn bad':'good');
+ create('strong',r,text);
+ if(errors.length){const ul=create('ul',r);for(const msg of errors.slice(0,8))create('li',ul,msg);if(errors.length>8)create('li',ul,(errors.length-8)+' more error(s).');}
+}
+for(const id of Object.keys(examples))$(id).onclick=()=>{$('csv').value=examples[id];report('Example loaded. Select Validate & preview.');$('open-preview').hidden=true;};
+$('csv').addEventListener('input',()=>{$('open-preview').hidden=true;report('Edited. Validate to update the dashboard.');});
+$('run').onclick=()=>{
+ const {errors,records}=parse($('csv').value);
+ if(errors.length){report('Release rejected. Last valid view kept.',errors);$('open-preview').hidden=true;return;}
+ data=records;const n=records.filter(r=>status(r)==='Suppressed').length;
+ $('dataset-label').textContent='Local test release';$('metric').value=records[0].indicator;render();
+ report('Release passed: '+records.length+' row(s), '+n+' suppressed.');$('open-preview').hidden=false;
+};
+$('reset').onclick=()=>{data=sample();$('dataset-label').textContent='Built-in sample';$('metric').value='grad';$('year').replaceChildren();$('group').replaceChildren();render();report('Built-in sample restored.');$('open-preview').hidden=false;};
+$('open-preview').onclick=()=>{show(false);$('explore-btn').focus();};
+$('csv').value=examples.clean;render();
+</script></body></html>
