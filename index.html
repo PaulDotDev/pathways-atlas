@@ -48,6 +48,12 @@ body{background:var(--mn-page);color:var(--mn-navy);font-variant-numeric:tabular
 @media(prefers-reduced-motion:no-preference){.coal-svg svg>g,.coal-svg svg>rect,.coal-svg svg>circle{animation:coal-fade .2s ease-out}@keyframes coal-fade{from{opacity:.45}to{opacity:1}}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 @media print{@page{size:letter;margin:12mm}body{background:#fff!important}body>*{display:none!important}body>main{display:block!important;width:auto!important;margin:0!important}main>*{display:none!important}main>#coal-print-page{display:block!important;padding:0!important;font-size:10pt!important}#coal-print-page h2{font-size:18pt!important}#coal-print-page table{width:100%!important;min-width:0!important;font-size:8.5pt!important}#coal-print-page tr{break-inside:avoid}#coal-print-page p{max-width:none!important}#coal-print-page a{color:#002d5d!important}}
+@media(max-width:530px){
+ .site-nav a,.site-nav .member-cta{font-size:.73rem}
+ .snapshot-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .snapshot{padding:12px 11px}.snapshot:nth-child(3){grid-column:1/-1}
+ .snapshot small{font-size:.69rem;line-height:1.3}.snapshot strong{font-size:1.58rem}.snapshot p{font-size:.79rem}.snapshot .source-pill{font-size:.71rem}
+}
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="mast"><div class="wrap"><a class="brand" href="#" aria-label="Pathways Atlas home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</a><nav class="site-nav" aria-label="On this page"><a href="#mn-public">Explore Data</a><a href="#coal-roadmap">Roadmap</a><a href="#sources">Sources &amp; Methods</a><a class="member-cta" href="#epc-workspace"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.5 8V6a4.5 4.5 0 0 1 9 0v2M5 8h10a1.5 1.5 0 0 1 1.5 1.5V16a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 16V9.5A1.5 1.5 0 0 1 5 8z" stroke="currentColor" stroke-width="1.5"/></svg>Member Workspace</a></nav></div></header><div class="prototype-strip"><div class="wrap"><strong>Independent RFP Concept Prototype</strong><span>Official Minnesota public releases · Illustrative schemas are badged</span></div></div>
@@ -471,7 +477,7 @@ function plot(sel, rows){
  const paired=(a,b)=>a&&b&&observed(a)&&observed(b)&&a.benchmark&&b.benchmark&&a.indicator===b.indicator&&a.group===b.group&&a.period===b.period&&(g==='mn'||p==='mn')&&meta.unit==='%';
  const reliable=r=>r.geography===p&&paired(rows.find(a=>a.geography===g&&a.period===r.period),r);
  const name=r=>geoBy.get(r.geography).name;
- const maskText=r=>demo(r)?(r.qualifier?.includes('n < 10')?'Demo mask · n < 10':'Demo mask'):'Suppressed at source';
+ const maskText=r=>demo(r)?(r.qualifier?.includes('n < 10')?'Masked (n < 10) · demo':'Demo mask'):'Suppressed at source';
  const explanation=r=>name(r)+' · '+r.period+' · '+(r.value===null?maskText(r):format(r,meta.unit)+(demo(r)?' · Illustrative only':reliable(r)?' · Comparable benchmark':''));
  const condensed=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s;
  const color=r=>demo(r)?'#936224':r.geography===g?blue:teal;
