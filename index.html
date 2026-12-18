@@ -20,6 +20,8 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 @media(max-width:750px){.hero-grid{grid-template-columns:1fr;gap:22px}.illustration{max-width:340px;min-height:0;justify-self:center}.hero{padding:36px 0 32px}.pipeline{grid-template-columns:1fr 1fr}}
 @media(max-width:470px){.cards,.school-grid{grid-template-columns:1fr}.tabs button{font-size:.77rem;padding:7px}.hero-tools{gap:9px}.mast .pill{letter-spacing:.06em}.pipeline li{padding:10px}}
 @media(prefers-reduced-motion:no-preference){button,.school{transition:background-color .15s,box-shadow .15s}}
+.graph-select{display:grid;gap:4px;font-size:.78rem;font-weight:850;min-width:min(100%,190px)}.chart-surface{border-radius:21px;overflow:hidden;background:linear-gradient(177deg,#f7fcff,#ebf5ff);border:1px solid #d5e6f8;margin-top:10px}.chart text{fill:#416087}.chart text.axis-emphasis{fill:#133776;font-weight:850}.chart .chart-name{font-weight:800;fill:#17355f}.chart .chart-value{font-weight:850;fill:#17355f}.tooltip{margin-top:8px;padding:6px 2px}.chart [tabindex]{cursor:pointer}.chart [tabindex]:focus{stroke:#0d2350;stroke-width:4}.legend span:first-child:before{background:#245bb8}.legend span+span:before{background:#078298}.chart svg{overflow:visible}
+@media(max-width:600px){.chart text{font-size:20px}.chart .chart-value,.chart .chart-name{font-size:21px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="mast"><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</div><span class="pill">Synthetic data demo</span></div></header>
@@ -40,9 +42,9 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 <button class="school" type="button" data-school="Cedar North High" aria-pressed="true"><strong>Cedar North High</strong><span>Fictional school · community A</span></button>
 <button class="school" type="button" data-school="Riverbend High" aria-pressed="false"><strong>Riverbend High</strong><span>Fictional school · community B</span></button>
 </div><p class="school-msg muted" id="school-focus" aria-live="polite"></p>
-<div class="filter"><label>Outcome<select id="metric"><option value="grad">Four-year graduation</option><option value="college">Fall college enrollment</option></select></label><label>Cohort year<select id="year"></select></label><label>Student group<select id="group"></select></label></div></div>
+<div class="filter"><label>Outcome<select id="metric"><option value="grad">Four-year graduation</option><option value="college">Fall college enrollment</option><option value="attendance">Consistent attendance</option><option value="ontrack">Ninth grade on track</option></select></label><label>Cohort year<select id="year"></select></label><label>Student group<select id="group"></select></label></div></div>
 <div class="tiles" id="tiles" aria-live="polite"></div>
-<div class="stack"><section class="panel"><div class="section-head"><h2>Outcome trends</h2><span class="label">Fixed scale · 0–100%</span></div><div class="legend" id="legend"></div><svg id="chart" class="chart" viewBox="0 0 760 260" role="group" aria-labelledby="chart-title"><title id="chart-title">School outcome trend</title></svg><p class="tooltip" id="point" aria-live="polite">Focus or tap a point to see its value.</p></section>
+<div class="stack"><section class="panel"><div class="section-head"><div><p class="kicker">A closer look</p><h2>Outcomes at a glance</h2><p class="muted" id="graph-subtitle"></p></div><label class="graph-select" for="chart-style">Chart style<select id="chart-style"><option value="trend">Trend lines</option><option value="bars">Side-by-side bars</option><option value="dots">Dot comparison</option></select></label></div><div class="legend" id="legend"></div><div class="chart-surface"><svg id="chart" class="chart" viewBox="0 0 760 300" role="group" aria-labelledby="chart-title"><title id="chart-title">School outcome trend</title></svg></div><p class="tooltip" id="point" aria-live="polite">Focus or tap a point to see its value.</p></section>
 <section class="panel"><div class="section-head"><h2>Data behind the chart</h2></div><div class="tablewrap"><table><caption id="table-caption"></caption><thead><tr><th scope="col">Year</th><th scope="col">School</th><th scope="col">Reported rate</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div><details><summary>Definitions and privacy</summary><p id="definition" class="muted"></p><p class="muted">Rates are calculated from synthetic counts. Cohorts under 10, and cells with fewer than 5 successes or non-successes, are hidden in this demo. The explorer never publishes combined totals or counts. This illustrative rule is not production disclosure control.</p></details></section></div>
 </section>
 <section id="lab" hidden aria-labelledby="lab-title"><div class="panel"><p class="kicker">02 / Sandbox</p><h2 id="lab-title">Test a synthetic data release</h2><p class="note">Enter only fictional, aggregate counts. Do not paste or upload student records, names, IDs, or other personal information. Processing stays in this tab; the page sends no entries to a server and does not save them.</p>
@@ -63,7 +65,7 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 </div></section>
 <section id="handoff" aria-labelledby="handoff-title" hidden>
 <div class="panel"><p class="kicker">04 / Pilot &amp; handoff</p><h2 id="handoff-title">From a school pilot to an EPC-owned tool</h2>
-<p class="note">The schools below are real candidates, not approved participants. All outcomes in the explorer are fictional and are not attributed to them. EPC’s first-year prototype is for member organizations, not a public reporting launch.</p>
+<p class="note">The schools below are real candidates, not approved participants. All outcomes in the explorer are fictional and are not attributed to them. Attendance and ninth grade on track are additional examples, not proposed commitments. EPC’s first-year prototype is for member organizations, not a public reporting launch.</p>
 <div class="cards">
 <article class="card"><p class="mini">Recommended starting school · Rice County</p><h3>Northfield High School</h3><p>Start with its school-level four-year graduation measure. Confirm the reporting ID, years and cohort counts before committing. Rice County is represented by Healthy Community Initiative in the coalition.</p><a href="https://northfieldschools.org/schools/northfield-high-school/" target="_blank" rel="noopener noreferrer">Official school page ↗</a></article>
 <article class="card"><p class="mini">Proposed comparison · Rochester</p><h3>John Marshall High School</h3><p>Compare against a single Rochester school rather than a district average. Rochester is represented by Cradle 2 Career. If years or definitions do not align, show separate views instead of a gap.</p><a href="https://jmhs.rochesterschools.org/" target="_blank" rel="noopener noreferrer">Official school page ↗</a></article>
@@ -84,15 +86,16 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 const $=id=>document.getElementById(id);
 const header='school,year,indicator,group,eligible,achieved';
 const places=['Cedar North High','Riverbend High'];
-const metricNames={grad:'Four-year graduation',college:'Fall college enrollment'};
+const metricNames={grad:'Four-year graduation',college:'Fall college enrollment',attendance:'Consistent attendance',ontrack:'Ninth grade on track'};
+const metricKeys=Object.keys(metricNames);
 const groups=['All students','First-generation','Multilingual learners'];
-const definitions={grad:'Denominator: the simulated adjusted cohort; numerator: students graduating within four years.',college:'Denominator: simulated high school graduates; numerator: those enrolling in college the fall after graduating. This is a different population from the graduation cohort.'};
+const definitions={grad:'Denominator: the simulated adjusted cohort; numerator: students graduating within four years.',college:'Denominator: simulated high school graduates; numerator: those enrolling in college the fall after graduating. This is a different population from the graduation cohort.',attendance:'Illustrative definition: enrolled students attending at least 90% of their enrolled school days. Denominator: eligible enrolled students in the selected school year.',ontrack:'Illustrative definition: first-time ninth graders earning enough credits by year-end to stay on pace for graduation. Denominator: eligible first-time ninth graders; an actual pilot would use an approved credit rule.'};
 function sample(){
  const out=[];
- for(let y=2022;y<=2026;y++)for(let a=0;a<2;a++)for(let m=0;m<2;m++)for(let g=0;g<3;g++){
+ for(let y=2022;y<=2026;y++)for(let a=0;a<2;a++)for(let m=0;m<metricKeys.length;m++)for(let g=0;g<3;g++){
   const n= g===2&&a===1&&y===2025?8:[284,91,45][g]+(y-2022)*7+a*13-m*12;
-  const rate=(m===0?.80:.53)+(y-2022)*(a===0?.018:.026)+a*(m===0?-.06:.035)-g*.055;
-  out.push({community:places[a],year:y,indicator:m===0?'grad':'college',group:groups[g],eligible:n,achieved:Math.round(n*rate)});
+  const rate=[.80,.53,.69,.73][m]+(y-2022)*(a===0?.018:.026)+a*[-.06,.035,.05,-.045][m]-g*.055;
+  out.push({community:places[a],year:y,indicator:metricKeys[m],group:groups[g],eligible:n,achieved:Math.round(n*rate)});
  } return out;
 }
 function status(r){return !r?'Not reported':r.eligible<10||r.achieved<5||r.eligible-r.achieved<5?'Suppressed':'Reported'}
@@ -157,34 +160,79 @@ function render(){
   if(year===y)tr.style.background='#edf6ff';
   for(const val of [year,c,fmt(rate(rec)),status(rec)])create('td',tr,val);
  }
- const chart=$('chart');chart.replaceChildren();create('title',chart,'Trend for '+metricNames[metric],{id:'chart-title'});
- $('legend').replaceChildren();places.forEach(c=>create('span',$('legend'),c));
- $('point').textContent=years.length?'Focus or tap a point to see its value.':'Switch outcomes or load another dataset.';
- const x=i=>years.length===1?405:73+i*627/Math.max(1,years.length-1), z=n=>221-1.91*n;
- for(const t of [0,25,50,75,100]){
-  create('line',chart,undefined,{x1:68,x2:716,y1:z(t),y2:z(t),stroke:'#d4e5f6'});
-  create('text',chart,t+'%',{x:60,y:z(t)+4,'text-anchor':'end'});
- }
- years.forEach((v,i)=>{
-  if(years.length<=8||i%Math.ceil(years.length/6)===0||i===years.length-1)
-   create('text',chart,v,{x:x(i),y:249,'text-anchor':'middle','font-weight':v===y?800:400});
- });
- places.forEach((c,j)=>{
-  const col=j?'#537cad':'#255ead';let prev=null;
-  years.forEach((v,i)=>{
-   const rr=rate(lookup(c,v)), xx=x(i);if(rr===null){prev=null;return;}
-   const yy=z(rr);
-   if(prev)create('line',chart,undefined,{x1:prev[0],y1:prev[1],x2:xx,y2:yy,stroke:col,'stroke-width':c===focused?4:2.4,'stroke-dasharray':j?'7 4':'none'});
-   prev=[xx,yy];
-   const label=c+' · '+v+' · '+fmt(rr);
-   const dot=create(j?'rect':'circle',chart,undefined,{...(j?{x:xx-5,y:yy-5,width:10,height:10,rx:1}:{cx:xx,cy:yy,r:5}),fill:col,tabindex:0,role:'button','aria-label':label});
-   const show=()=>$('point').textContent=label;
-   for(const event of ['focus','pointerenter','click'])dot.addEventListener(event,show);
-   dot.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
-  });
- });
+ drawChart({metric,years,y,lookup,rates});
 }
-for(const id of ['metric','year','group'])$(id).addEventListener('change',render);
+function drawChart({metric,years,y,lookup,rates}){
+ const chart=$('chart'), mode=$('chart-style').value, colors=['#245bb8','#078298'];
+ chart.replaceChildren();
+ create('title',chart,metricNames[metric]+' · '+(mode==='trend'?'trend over time':y||'no year'),{id:'chart-title'});
+ $('graph-subtitle').textContent=mode==='trend'?'All available years · selected year highlighted · 0–100%':(y?y+' cohort':'No cohort selected')+' · fixed scale from 0 to 100%';
+ $('legend').replaceChildren();places.forEach(c=>create('span',$('legend'),c));
+ $('point').textContent=years.length?'Focus or tap a mark to see its value. Missing and suppressed results are not plotted.':'Switch outcomes or load another dataset.';
+ const add=(tag,attrs,text)=>create(tag,chart,text,attrs);
+ const ink='#17355f';
+ const explain=(el,i,v,r)=>{
+  const label=places[i]+' · '+v+' · '+fmt(r);
+  el.setAttribute('tabindex','0');el.setAttribute('role','button');el.setAttribute('aria-label',label);
+  const show=()=>$('point').textContent=label;
+  for(const event of ['focus','pointerenter','click'])el.addEventListener(event,show);
+  el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});
+ };
+ const mark=(xx,yy,i,v,r)=>{
+  const el=i===0?add('circle',{cx:xx,cy:yy,r:6.5,fill:colors[i],stroke:'#fff','stroke-width':2}):add('rect',{x:xx-6,y:yy-6,width:12,height:12,rx:3,fill:colors[i],stroke:'#fff','stroke-width':2});
+  explain(el,i,v,r);
+ };
+ const Y=p=>251-2.12*p;
+ function grid(){
+  for(const tick of [0,25,50,75,100]){
+   add('line',{x1:73,x2:713,y1:Y(tick),y2:Y(tick),stroke:tick?'#cddff2':'#9bb7d7','stroke-dasharray':tick?'4 5':'none'});
+   add('text',{x:62,y:Y(tick)+5,'text-anchor':'end',class:tick===100?'axis-emphasis':''},tick+'%');
+  }
+ }
+ if(mode==='trend'){
+  const x=i=>years.length===1?393:83+i*618/Math.max(1,years.length-1);
+  if(years.includes(y))add('rect',{x:x(years.indexOf(y))-14,y:30,width:28,height:224,rx:12,fill:'#d9eaff'});
+  grid();
+  years.forEach((v,i)=>{if(v===y||years.length<=7||i%Math.ceil(years.length/6)===0||i===years.length-1)
+   add('text',{x:x(i),y:281,'text-anchor':'middle',class:v===y?'axis-emphasis':''},v);});
+  places.forEach((c,i)=>{
+   let prev=null;
+   years.forEach((v,k)=>{
+    const r=rate(lookup(c,v)),xx=x(k);if(r===null){prev=null;return;}
+    const yy=Y(r);
+    if(prev)add('line',{x1:prev[0],y1:prev[1],x2:xx,y2:yy,stroke:colors[i],'stroke-width':c===focused?4:3,'stroke-dasharray':i?'8 5':'none','stroke-linecap':'round'});
+    prev=[xx,yy];mark(xx,yy,i,v,r);
+   });
+  });
+ }else if(mode==='bars'){
+  grid();
+  const centers=[268,538],width=124;
+  add('rect',{x:centers[places.indexOf(focused)]-120,y:20,width:240,height:236,rx:18,fill:'#d9eaff',opacity:.35});
+  places.forEach((c,i)=>{
+   const xx=centers[i],r=rates[i];
+   add('text',{x:xx,y:281,'text-anchor':'middle',class:'chart-name'},c);
+   if(r===null){add('text',{x:xx,y:205,'text-anchor':'middle',class:'chart-value'},y?status(lookup(c,y)):'Not reported');return;}
+   const el=add('rect',{x:xx-width/2,y:Y(r),width,height:251-Y(r),rx:12,fill:colors[i]});explain(el,i,y,r);
+   add('text',{x:xx,y:Math.max(24,Y(r)-11),'text-anchor':'middle',class:'chart-value'},fmt(r));
+  });
+ }else{
+  const X=p=>231+4.55*p;
+  for(const t of [0,25,50,75,100]){
+   add('line',{x1:X(t),x2:X(t),y1:64,y2:232,stroke:'#cddff2','stroke-dasharray':'4 5'});
+   add('text',{x:X(t),y:265,'text-anchor':'middle'},t+'%');
+  }
+  places.forEach((c,i)=>{
+   const yy=108+i*80,r=rates[i];
+   add('text',{x:26,y:yy+5,class:'chart-name'},c);
+   add('line',{x1:X(0),x2:X(100),y1:yy,y2:yy,stroke:'#b7cfe8','stroke-width':2});
+   if(r===null){add('text',{x:X(50),y:yy-13,'text-anchor':'middle',class:'chart-value'},y?status(lookup(c,y)):'Not reported');return;}
+   add('line',{x1:X(0),x2:X(r),y1:yy,y2:yy,stroke:colors[i],'stroke-opacity':.24,'stroke-width':6,'stroke-linecap':'round'});
+   mark(X(r),yy,i,y,r);
+   add('text',{x:X(r),y:yy-18,'text-anchor':'middle',class:'chart-value'},fmt(r));
+  });
+ }
+}
+for(const id of ['metric','year','group','chart-style'])$(id).addEventListener('change',render);
 const views={explore:['explore','explore-btn'],lab:['lab','lab-btn'],pipeline:['pipeline-view','pipeline-btn'],handoff:['handoff','handoff-btn']};
 function show(name,focus=false){
  for(const [key,[panel,btn]] of Object.entries(views)){ $(panel).hidden=key!==name;$(btn).setAttribute('aria-pressed',String(key===name));}
@@ -194,7 +242,7 @@ for(const [name,[_,btn]] of Object.entries(views))$(btn).onclick=()=>show(name);
 $('hero-explore').onclick=()=>{show('explore',true);$('main').scrollIntoView({block:'start'});};
 for(const b of document.querySelectorAll('[data-school]'))b.onclick=()=>{focused=b.dataset.school;render();};
 const examples={
- clean:header+'\nCedar North High,2025,grad,All students,120,99\nRiverbend High,2025,grad,All students,110,84\nCedar North High,2026,grad,All students,125,107\nRiverbend High,2026,grad,All students,117,96\nCedar North High,2026,college,All students,106,68\nRiverbend High,2026,college,All students,95,62',
+ clean:header+'\nCedar North High,2025,grad,All students,120,99\nRiverbend High,2025,grad,All students,110,84\nCedar North High,2026,grad,All students,125,107\nRiverbend High,2026,grad,All students,117,96\nCedar North High,2026,college,All students,106,68\nRiverbend High,2026,college,All students,95,62\nCedar North High,2026,attendance,All students,125,102\nRiverbend High,2026,attendance,All students,117,95\nCedar North High,2026,ontrack,All students,98,76\nRiverbend High,2026,ontrack,All students,95,71',
  small:header+'\nCedar North High,2026,grad,Multilingual learners,31,24\nRiverbend High,2026,grad,Multilingual learners,8,6',
  invalid:header+'\nCedar North High,2026,grad,All students,50,55\nRiverbend High,2026,grad,All students,50,41\nRiverbend High,2026,grad,All students,50,40'
 };
@@ -239,7 +287,7 @@ $('download-handoff').onclick=()=>download('pathways-atlas-handoff.md',[
  '# Pathways Atlas: demo handoff',
  'Scope: synthetic school-level prototype. The real pilot candidates are Northfield High School and John Marshall High School in Rochester; EPC must approve participation and verify reporting IDs before real data is used.',
  'Sources: Minnesota Department of Education Data Center (graduation); Minnesota SLEDS (separate fall college enrollment measure). Verify year, cohort, coverage and permissions.',
- 'Data dictionary: school (fictional display name), year (cohort year), indicator (grad or college), group (selected student group), eligible (denominator count), achieved (numerator count). Production adds stable source school identifiers, source release identity, and approved disclosure flags.',
+ 'Data dictionary: school (fictional display name), year (cohort year), indicator (grad, college, attendance, or ontrack), group (selected student group), eligible (denominator count), achieved (numerator count). Production adds stable source school identifiers, source release identity, and approved disclosure flags.',
  'Release flow: EventBridge schedule → authorized historical/incremental extraction → S3 raw versions and manifest → Step Functions validation → RDS PostgreSQL staging and transactional promotion → read-only API. Deploy in EPC-owned accounts. No live AWS resources are provisioned by this demonstration.',
  'Test: open Data test lab and run Clean example, Invalid example, and Small cohort. Verify the invalid release preserves the last good view and the small cohort exposes no percentage. The AWS tab simulates successful backfill, no-op replay, quarantine and rollback; its state is separate from the outcome explorer.',
  'Production runbook: review CloudWatch freshness and failure alerts, identify the source and release ID, correct the issue upstream or in the approved adapter, reprocess idempotently, reconcile totals, approve promotion, and retain a last-good version. Rehearse rollback and restore with an EPC operator.',
