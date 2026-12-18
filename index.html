@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; img-src data:; connect-src 'self'; form-action 'none'; base-uri 'none'">
 <title>Pathways Atlas | Minnesota Graduation Data</title>
 <style>
 :root{--ink:#152e28;--muted:#4d655d;--pine:#123c32;--jade:#087960;--ochre:#a34b1c;--paper:#f4f6ef;--line:#d8e1d9;--white:#fff;--r:24px}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,sans-serif}h1,h2,p{margin:0}h1,h2{line-height:1.12}h1{font:700 clamp(2.5rem,6vw,5.4rem)/.99 Georgia,serif;letter-spacing:-.06em;max-width:13ch}h2{font:700 clamp(1.45rem,3vw,2.1rem)/1.16 Georgia,serif;letter-spacing:-.025em}button,select,textarea{font:inherit}button,select{cursor:pointer}button:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid #ac631e;outline-offset:3px}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.mast{background:#112f28;color:#fff}.mast .wrap{min-height:69px;display:flex;justify-content:space-between;align-items:center;gap:14px}.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.02em}.brand svg{width:27px}.pill{border:1px solid #b8d9b7;border-radius:999px;color:#d9efd3;font-size:.73rem;font-weight:800;letter-spacing:.12em;padding:7px 12px;text-transform:uppercase}.hero{position:relative;overflow:hidden;background:linear-gradient(116deg,#163e34,#1d5946);color:#fff;padding:57px 0 65px}.hero p:not(.kicker){max-width:51ch;color:#e1efdf;margin-top:18px}.hero .wrap{position:relative;z-index:1}.hero-art{position:absolute;inset:auto -2% -15% auto;width:60%;height:120%;color:#aadeae;opacity:.39;pointer-events:none}.kicker{font-size:.74rem;letter-spacing:.18em;font-weight:850;text-transform:uppercase;margin-bottom:13px;color:var(--jade)}.hero .kicker{color:#c4e9c0}.tabs{display:flex;gap:9px;margin:24px 0}.tabs button,.action{border:1px solid #b8cbc0;background:white;color:var(--pine);font-weight:750;border-radius:999px;padding:9px 17px}.tabs button[aria-pressed="true"],.action.primary{background:var(--pine);color:white;border-color:var(--pine)}.action:hover,.tabs button:hover{box-shadow:0 0 0 2px #b6d2ba}.panel,.tile{background:white;border:1px solid var(--line);border-radius:var(--r);padding:23px;box-shadow:0 10px 30px #193b2810}.filter{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin-top:17px}.filter label{display:grid;gap:5px;font-weight:700;font-size:.83rem}select,textarea{min-width:0;border:1px solid #b3c6bc;border-radius:12px;color:var(--ink);background:#f7faf6;padding:10px 12px;width:100%}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:17px 0}.tile strong{display:block;font:700 clamp(1.65rem,4vw,3rem)/1.1 Georgia,serif;margin:8px 0;letter-spacing:-.04em}.tile .kicker{margin:0}.muted{font-size:.9rem;color:var(--muted)}.stack{display:grid;gap:18px}.section-head{display:flex;justify-content:space-between;align-items:start;gap:10px;flex-wrap:wrap}.legend{display:flex;gap:16px;flex-wrap:wrap;margin:11px 0 3px;font-size:.83rem;font-weight:700}.legend span:before{content:'';display:inline-block;width:.75rem;height:.75rem;border-radius:50%;background:var(--jade);margin-right:6px}.legend span+span:before{background:var(--ochre);border-radius:2px}.chart{width:100%;height:auto;min-height:180px;display:block;overflow:visible}.chart text{font:14px system-ui;fill:var(--muted)}.chart circle,.chart rect{outline:none}.chart circle:focus,.chart rect:focus{stroke:#182e27;stroke-width:4}.tooltip{min-height:1.6em;font-size:.9rem;color:var(--muted)}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-size:.92rem}th,td{border-bottom:1px solid var(--line);padding:10px 9px}thead{background:#eff5ed}caption{text-align:left;padding:8px 0;color:var(--muted)}.note{background:#ecf5eb;border-left:4px solid #5a976e;padding:13px 16px;border-radius:0 12px 12px 0;margin:12px 0}.warn{background:#fff0df;border-color:#aa5627}.bad{color:#8b221d}.good{color:#075442}textarea{min-height:174px;font:14px/1.6 ui-monospace,monospace;resize:vertical}.actions{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.result{min-height:42px}.result ul{margin:8px 0;padding-left:22px}footer{padding:36px 0;color:var(--muted);font-size:.86rem}.label{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:820}.columns{display:grid;grid-template-columns:1fr 1fr;gap:15px}details{margin-top:13px}summary{cursor:pointer;font-weight:700}.skip{position:absolute;left:10px;top:-80px;background:white;padding:10px;z-index:6}.skip:focus{top:8px}[hidden]{display:none!important}@media(max-width:650px){.wrap{width:calc(100% - 28px)}.hero{padding:43px 0}.hero-art{width:100%;opacity:.17}.filter,.columns{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(2,1fr);gap:9px}.tile:last-child{grid-column:1/-1}.panel,.tile{padding:15px;border-radius:17px}.tabs button,.action{padding:8px 12px}.mast .pill{font-size:.61rem}.chart text{font-size:20px}}
@@ -31,10 +31,14 @@ dialog{width:min(540px,calc(100% - 32px));border:1px solid #cadff6;border-radius
 @media(max-width:850px){.mast .wrap{flex-wrap:wrap;justify-content:space-between;padding:10px 0}.site-nav{order:3;flex-basis:100%;gap:14px}.resource-grid,.roadmap{grid-template-columns:1fr 1fr}.snapshot{padding:14px}.hero{padding-bottom:62px}}
 @media(max-width:530px){.brand{font-size:1.08rem}.brand svg{width:25px;height:25px}.site-nav{gap:12px}.site-nav a,.account-actions button{font-size:.76rem}.account-actions button{padding:6px 8px}.resource-grid,.roadmap,.snapshot-strip{grid-template-columns:1fr}.snapshot-strip{gap:8px}.snapshot strong{font-size:2rem}.public-row{grid-template-columns:minmax(98px,1.4fr) minmax(36px,1.6fr) 49px}.pub-axis{margin-left:42%;margin-right:55px}.partner-panel{padding:18px}}
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style><style>.coal-ribbon{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:18px 0}.coal-stage{padding:12px;background:#edf6ff;border:1px solid #d4e6f8;border-radius:15px}.coal-stage h3{font:750 1.08rem Outfit;margin:0 0 6px;color:#173b70}.coal-stage button{display:block;width:100%;text-align:left;border:1px solid transparent;border-radius:9px;background:none;color:#1c4b80;padding:7px;margin:3px 0;font-size:.85rem;font-weight:750}.coal-stage button[aria-pressed=true]{background:#173e72;color:#fff}.coal-stage button small{display:block;font-size:.69rem;font-weight:700;opacity:.91}.coal-tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.coal-tools label{font-size:.82rem;font-weight:850;display:grid;gap:3px}.coal-checks{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:13px 0}.coal-checks label{font-size:.84rem;font-weight:760}.coal-boundaries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.coal-boundary{border:1px solid #d6e5f5;padding:12px;border-radius:14px;background:#f7fbff;font-size:.84rem}.coal-boundary b,.coal-boundary strong{display:block;margin-bottom:3px}.coal-tag,.coal-mask{display:inline-block;padding:3px 7px;border-radius:8px;font-size:.73rem;font-weight:850;color:#224e7e;background:#e1efff}.coal-mask{background:repeating-linear-gradient(135deg,#edf4fe,#edf4fe 6px,#d8e7fa 6px,#d8e7fa 9px)}.coal-illustrative{color:#734c16;background:#fff1d2}.coal-chart-head h3{font:650 1.38rem Outfit;margin:5px 0}.coal-chart-head .actions{margin:0}.coal-svg{margin:14px 0 0}.coal-chart-head{margin-top:12px}.coal-method-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:5px 0}.coal-method-grid p{font-size:.84rem}.coal-road-btn{text-align:left;width:100%;cursor:pointer;color:#153f72}.coal-road-btn:hover{background:#dfedff}.coal-footnote{font-size:.8rem;color:#465d7a}#coal-print-page{display:none}
+@media(max-width:760px){.coal-ribbon,.coal-tools{grid-template-columns:repeat(2,minmax(0,1fr))}.coal-chart-head .actions{margin-top:5px}}
+@media(max-width:420px){.coal-boundaries,.coal-method-grid{grid-template-columns:1fr}.coal-ribbon{gap:6px}.coal-tools{gap:6px}.coal-tools label{font-size:.72rem}.coal-tools select{padding:8px 5px}.coal-stage{padding:7px}.coal-stage h3{font-size:.97rem}}
+@media print{body>*{display:none!important}body #coal-print-page{display:block!important;color:#111;padding:12pt;font:12pt/1.4 system-ui}#coal-print-page table{width:100%}#coal-print-page h2{font-size:20pt}#coal-print-page a{color:#123363;overflow-wrap:anywhere}#coal-print-page th,#coal-print-page td{padding:4pt}}
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
-<header class="mast"><div class="wrap"><a class="brand" href="#" aria-label="Pathways Atlas home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</a><nav class="site-nav" aria-label="On this page"><a href="#mn-public">Explore data</a><a href="#sources">Sources &amp; methods</a><a href="#partners">For partners</a></nav><div class="account-actions"><button type="button" data-access="login">Log in</button><button type="button" class="register" data-access="register">Register</button></div></div></header>
-<section class="hero"><div class="wrap hero-grid"><div><p class="kicker">Minnesota public education data</p><h1>Minnesota’s <span>student pathways.</span></h1><p>Explore what Minnesota publishes about graduation and attendance. See statewide trends, outcomes by student group, and a historical local snapshot, with a source for every figure.</p><div class="hero-tools"><a href="#mn-public">Explore the data ↓</a><a class="hero-secondary" href="#partners">For education partners</a></div></div>
+<header class="mast"><div class="wrap"><a class="brand" href="#" aria-label="Pathways Atlas home"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</a><nav class="site-nav" aria-label="On this page"><a href="#mn-public">Explore data</a><a href="#sources">Sources &amp; methods</a><a href="#coal-roadmap">Roadmap</a><a href="#epc-workspace">Member workspace</a></nav><div class="account-actions"><button type="button" data-access="login">Log in</button><button type="button" class="register" data-access="register">Register</button></div></div></header>
+<section class="hero"><div class="wrap hero-grid"><div><p class="kicker">Minnesota public education data</p><h1>Minnesota’s <span>student pathways.</span></h1><p>Explore published milestones from early learning through postsecondary education. Compare public indicators, see what data is missing, and preview how EPC partners could review releases.</p><div class="hero-tools"><a href="#mn-public">Explore the data ↓</a><a class="hero-secondary" href="#epc-workspace">Explore the member workspace</a></div></div>
 <svg class="illustration" viewBox="0 0 480 310" aria-hidden="true"><defs><linearGradient id="card-bg" x2="1" y2="1"><stop stop-color="#e6f9ff"/><stop offset="1" stop-color="#9fd9ff"/></linearGradient></defs>
 <rect x="18" y="13" width="444" height="284" rx="34" fill="#70baee" opacity=".34"/><rect x="36" y="29" width="408" height="251" rx="31" fill="url(#card-bg)"/>
 <circle cx="359" cy="98" r="48" fill="#f2fbff" opacity=".75"/><path d="M36 185q75-42 153 2t156-1q54-28 99-10v73q0 31-31 31H67q-31 0-31-31z" fill="#8dc9f2"/>
@@ -49,16 +53,31 @@ dialog{width:min(540px,calc(100% - 32px));border:1px solid #cadff6;border-radius
 <article class="snapshot"><small>Class of 2024 · statewide</small><strong>59,720</strong><p>Students graduated within four years.</p><a href="https://content.govdelivery.com/accounts/MNMDE/bulletins/3986df4" target="_blank" rel="noopener noreferrer">Read the 2024 release ↗</a></article>
 <article class="snapshot"><small>2026 accountability release</small><strong>≥76.5%</strong><p>Of students attended more than 90% of the time, as reported by MDE.</p><a href="https://content.govdelivery.com/accounts/MNMDE/bulletins/42d0cae" target="_blank" rel="noopener noreferrer">Read the attendance release ↗</a></article>
 </section>
-<section id="mn-public" aria-labelledby="mn-title">
-<div class="panel"><div class="section-head"><div><p class="kicker">Minnesota in focus</p><h2 id="mn-title">High school graduation in Minnesota</h2></div><span class="public-badge">Official public data</span></div>
-<p class="muted">Explore four-year graduation rates statewide, by student group, or in the historical Northfield High School snapshot.</p>
-<div class="public-banner"><label class="graph-select public-choose" for="pub-series">View<select id="pub-series"><option value="statewide">Statewide trend · 2022–2025</option><option value="groups24">Minnesota student groups · Class of 2024</option><option value="groups23">Minnesota student groups · Class of 2023</option><option value="northfield">Northfield High School · 2018 snapshot</option></select></label><label class="graph-select" for="pub-style">Chart style<select id="pub-style"><option value="bars">Bars</option><option value="dots">Dots</option><option value="trend">Trend line</option></select></label></div>
-<div class="chart-surface" id="pub-trend-wrap" hidden><svg id="pub-trend" class="chart" viewBox="0 0 760 295" role="group" aria-label="Statewide four-year graduation rate trend"></svg></div>
-<div id="pub-chart" class="public-rows" aria-label="Four-year graduation rate chart. Choose a row for its source."></div><p class="pub-axis" id="pub-axis" aria-hidden="true"><span>0%</span><span>100%</span></p>
-<div class="note public-details"><p id="pub-detail" aria-live="polite"></p><a id="pub-source" class="pub-source" target="_blank" rel="noopener noreferrer">View original release ↗</a></div>
-<p class="muted public-caution" id="pub-caution"></p>
-<details><summary>Data table and sources</summary><div class="tablewrap"><table><caption>Rates as originally published. Values are not recomputed.</caption><thead><tr><th scope="col">Reporting area or student group</th><th scope="col">Class</th><th scope="col">Four-year rate</th><th scope="col">Source</th></tr></thead><tbody id="pub-table"></tbody></table></div></details>
-</div></section>
+<section id="mn-public" class="site-section panel" aria-labelledby="coal-title">
+  <div class="section-head"><div><p class="kicker">Coalition explorer</p><h2 id="coal-title">From early learning to what comes next</h2><p class="muted">Explore public indicators and see where a partner footprint needs a different source. This is not an official Minnesota or EPC website.</p></div><span class="public-badge">Public data first</span></div>
+  <div id="coal-indicators" class="coal-ribbon" aria-label="Cradle-to-career indicators"></div>
+  <div class="coal-tools">
+    <label>Community<select id="coal-geo"></select></label>
+    <label>Peer or benchmark<select id="coal-peer"></select></label>
+    <label>Student group<select id="coal-group"></select></label>
+    <label>Reporting period<select id="coal-period"></select></label>
+    <label>Chart style<select id="coal-style"><option value="bars">Bars</option><option value="dots">Dots</option><option value="line">Trend line</option></select></label>
+    <label>View as<select id="coal-role"><option value="partner">Executive / Community Partner</option><option value="technical">Data Committee / Technical</option></select></label>
+  </div>
+  <div class="coal-checks"><label><input type="checkbox" id="coal-illustrate"> Show illustrative records</label><span class="mini" id="coal-release"></span></div>
+  <div class="coal-boundaries" id="coal-boundaries"></div>
+  <div class="note" id="coal-takeaway" role="status" aria-live="polite"></div>
+  <div id="coal-method" class="note" hidden></div>
+  <div class="section-head coal-chart-head"><div><h3 id="coal-chart-title">Public indicators</h3><p id="coal-chart-note" class="muted"></p></div><div class="actions"><button class="action" id="coal-print">Print 1-page brief</button><button class="action" id="coal-csv">Download CSV</button></div></div>
+  <div class="chart-surface coal-svg"><svg class="chart" id="coal-chart" viewBox="0 0 760 305" role="group" aria-labelledby="coal-chart-title"></svg></div>
+  <p id="coal-point" class="tooltip" aria-live="polite"></p>
+  <div class="tablewrap"><table><caption>Rates as originally published. Values are not recomputed.</caption><thead><tr><th scope="col">Reporting area</th><th scope="col">Period</th><th scope="col">Student group</th><th scope="col">Result</th><th scope="col">Status and source</th></tr></thead><tbody id="coal-table"></tbody></table></div>
+  <details><summary>Privacy and suppressed results</summary><p class="muted">A suppressed cell is not a zero. The n &lt; 10 mask is an illustrative small-cell example based on <a href="https://education.mn.gov/mdeprod/idcplg?IdcService=GET_FILE&amp;Rendition=primary&amp;RevisionSelectionMethod=latestReleased&amp;dDocName=MDE074468#page=42" target="_blank" rel="noopener">MDE privacy guidance</a>. In production, follow the source’s current rules, including any complementary suppression. A source-approved three-year pooled estimate may help only if definitions match and disclosure checks pass; never average already-suppressed percentages.</p></details>
+  <p id="coal-load" class="muted" role="status">Loading versioned public data…</p>
+</section>
+<section id="coal-roadmap" class="site-section panel" aria-labelledby="coal-road-title"><p class="kicker">Phase 2 / Statutory roadmap</p><h2 id="coal-road-title">What the coalition could add next</h2><p class="muted">Pilot measures are proposed examples, not a fixed list or a new statutory interpretation.</p><div id="coal-roads" class="resource-grid"></div></section>
+<div id="coal-print-page" aria-hidden="true"></div>
+<dialog id="coal-road-dialog" aria-labelledby="coal-road-dialog-title"><div class="access-top"><p class="kicker">Indicator roadmap</p><button class="close-access" id="coal-road-close" type="button">Close</button></div><div class="access-body" id="coal-road-body"></div></dialog>
 <section class="site-section panel source-faq" id="sources" aria-labelledby="sources-title">
 <p class="kicker">Know where the numbers come from</p><h2 id="sources-title">Sources &amp; methods</h2><p class="muted">Use these as starting points, not as rankings or explanations of what caused an outcome.</p>
 <div class="resource-grid">
@@ -68,16 +87,36 @@ dialog{width:min(540px,calc(100% - 32px));border:1px solid #cadff6;border-radius
 </div>
 <details><summary>What does “four-year graduation rate” mean?</summary><p class="muted">Minnesota uses an adjusted cohort: the group of students entering ninth grade together, with adjustments for qualifying transfers and other exclusions. The rate is the share that graduates within four years. Figures here are reproduced as published, not recalculated.</p></details>
 <details><summary>Are these figures current for every school?</summary><p class="muted">No. This is a curated snapshot, not a live state feed. Each result shows its reporting period. The 2018 Northfield figures are historical; statewide student-group results are for the selected year, not school-level results.</p></details>
-<details><summary>What information does this site collect?</summary><p class="muted">The explorer uses published aggregate figures. This site has no application login backend, registration form, student records, or analytics scripts. The access screens are previews that do not accept credentials.</p></details>
+<details><summary>What information does this site collect?</summary><p class="muted">The explorer uses published aggregate figures. There is no application login backend, registration form, student record, or analytics script. The simulated workspace stores only the notes you choose to add on your own browser; use fictional notes and never enter personal information.</p></details>
 </section>
-<section class="site-section panel partner-panel" id="partners" aria-labelledby="partners-title">
-<p class="kicker">For education partners</p><h2 id="partners-title">What a partner workspace could add</h2><p class="muted">Public results stay open. A future organization-managed workspace could support source review and approved internal releases.</p>
-<div class="roadmap">
-<article class="step"><span class="seq" aria-hidden="true">1</span><h3>Connect approved sources</h3><p>Agree on reporting definitions, privacy rules, and how to receive each release.</p></article>
-<article class="step"><span class="seq" aria-hidden="true">2</span><h3>Review updates</h3><p>Check counts and source versions before a release goes live. Keep the last approved version available.</p></article>
-<article class="step"><span class="seq" aria-hidden="true">3</span><h3>Give partners the right access</h3><p>Use organization sign-in and approved roles for internal work. Keep public reporting separate.</p></article>
+<section id="epc-workspace" class="site-section panel" aria-labelledby="epcw-title">
+<style>
+#epc-workspace .epcw-head{display:flex;justify-content:space-between;gap:1rem;align-items:start;flex-wrap:wrap}#epc-workspace .epcw-ribbon{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0}#epc-workspace .epcw-ribbon [aria-selected=true]{background:#173763;color:#fff;border-color:#173763}#epc-workspace .epcw-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.7rem}#epc-workspace .epcw-fields label,#epc-workspace .epcw-note-label{display:grid;gap:.25rem;font-weight:750}#epc-workspace .epcw-note-label{margin-top:.75rem}#epc-workspace textarea{min-height:85px}#epc-workspace h3{font:650 1.25rem Outfit,system-ui,sans-serif;margin:.4rem 0}#epc-workspace article{padding:.8rem .95rem;border:1px solid #d0e2f5;border-radius:15px;background:#f7fbff;margin:.6rem 0}#epc-workspace .epcw-status{padding:.2rem .45rem;background:#e0efff;color:#15376a;border-radius:.5rem;font-weight:800;font-size:.8rem}#epc-workspace .epcw-list{padding:0;list-style:none}#epc-workspace .epcw-content{white-space:pre-wrap;overflow-wrap:anywhere}#epc-workspace dl{margin:0}#epc-workspace dt{font-weight:800}#epc-workspace dd{margin:0 0 .6rem}#epcw-feedback{min-height:1.5em}@media(max-width:700px){#epc-workspace .epcw-fields{grid-template-columns:1fr}}
+</style>
+<div class="epcw-head"><div><p class="kicker">Year 1 · Coalition operations</p><h2 id="epcw-title">EPC member workspace</h2><p class="muted">Public simulation of a future restricted workspace. It does not authenticate users, share notes, approve real releases, or connect to any agency.</p></div><button class="action primary" type="button" id="epcw-toggle" aria-controls="epcw-body" aria-expanded="false">Open simulated workspace</button></div>
+<div id="epcw-body" hidden>
+<div class="epcw-ribbon" role="tablist" aria-label="Simulated workspace tools">
+<button class="action" type="button" id="epcw-tab-notes" role="tab" aria-selected="true" aria-controls="epcw-notes">Context annotations</button>
+<button class="action" type="button" id="epcw-tab-queue" role="tab" aria-selected="false" aria-controls="epcw-queue" tabindex="-1">Release approval queue</button>
+<button class="action" type="button" id="epcw-tab-handoff" role="tab" aria-selected="false" aria-controls="epcw-handoff" tabindex="-1">Handoff &amp; sustainability</button>
 </div>
-<div class="actions"><button type="button" class="action primary" data-access="register">Preview partner registration</button><button type="button" class="action" data-access="login">Preview partner login</button></div>
+<div id="epcw-notes" role="tabpanel" aria-labelledby="epcw-tab-notes" tabindex="0">
+<h3>Add context to a data point</h3><p class="muted">Use invented program or community notes only. Do not enter student information, credentials, or restricted data. Notes stay in this browser, not with EPC; avoid using them on shared computers.</p>
+<div class="epcw-fields"><label>Indicator<select id="epcw-indicator"></select></label><label>Geography<select id="epcw-geography"></select></label><label>Reporting period<input type="text" id="epcw-period" maxlength="22" placeholder="e.g. 2024–25"></label></div>
+<label class="epcw-note-label">Illustrative context<textarea id="epcw-text" maxlength="480" placeholder="e.g. A fictional tutoring pilot began this term. This does not establish that it affected graduation."></textarea></label>
+<div class="actions"><button type="button" class="action primary" id="epcw-save">Save on this browser</button><button type="button" class="action" id="epcw-cancel" hidden>Cancel edit</button></div><p id="epcw-feedback" class="muted" role="status"></p><ul id="epcw-entries" class="epcw-list" aria-label="Locally saved annotations"></ul>
+</div>
+<div id="epcw-queue" role="tabpanel" aria-labelledby="epcw-tab-queue" tabindex="0" hidden>
+<h3>Review a simulated release</h3><p class="muted">Practice checking provenance and privacy before a release is approved. Tier labels indicate access planning, not guaranteed turnaround. Actions reset on reload and never change the public charts.</p>
+<label for="epcw-filter">Source access tier</label><select id="epcw-filter"><option value="all">All tiers</option><option value="1">Tier 1 · Public bulk download</option><option value="2">Tier 2 · Standard aggregate request</option><option value="3">Tier 3 · Future agreements or secure access</option></select><div id="epcw-cards"></div><p id="epcw-queue-msg" role="status"></p>
+</div>
+<div id="epcw-handoff" role="tabpanel" aria-labelledby="epcw-tab-handoff" tabindex="0" hidden>
+<h3>Keep day-to-day ownership with EPC</h3>
+<article><dl><dt>1. Acquire and record</dt><dd>An approved public export enters a versioned manifest. Record its publisher, cohort, release date, definitions, geography and direct source URL.</dd><dt>2. Validate and review</dt><dd>Run schema and duplicate checks. Review suppression, coverage changes and benchmark fit. Do not publish restricted inputs or any unsuppressed source files to public GitHub.</dd><dt>3. Approve, deploy, recover</dt><dd>A second reviewer checks the release. Publish the approved aggregate manifest with a tagged commit. To recover, revert to the last approved tag; keep links and acceptance checks in the runbook.</dd></dl></article>
+<label for="epcw-cadence">Maintenance planning scenario</label><select id="epcw-cadence"><option value="4">Quarterly review · 4 cycles / year</option><option value="12">Monthly review · 12 cycles / year</option></select><p id="epcw-estimate" class="note" role="status"></p>
+<p class="muted">Planning assumptions only: two hours per cycle to verify, test, and review; four hours per year for runbook and permissions review. This excludes new data adapters, source negotiations, license costs, and any restricted hosting. Static public assets need no database or app server; production restricted access needs a separate hosting and access decision.</p>
+</div>
+</div>
 </section>
 <footer class="site-footer"><span>Pathways Atlas is an independent concept. It is not an official Minnesota or EPC website.</span><span><a href="#sources">Sources &amp; privacy</a> &nbsp; <a href="#">Back to top ↑</a></span></footer></main>
 <dialog id="access-dialog" aria-labelledby="access-title"><div class="access-top"><p class="kicker">Partner workspace preview</p><button id="close-access" type="button" class="close-access">Close</button></div><div class="access-body"><h2 id="access-title"></h2><p id="access-intro"></p><p class="note"><strong>Preview only.</strong> No information is requested or sent, and no account will be created.</p><div id="access-options"></div><div id="access-next" class="access-next" role="status" aria-live="polite"></div></div></dialog>
@@ -89,83 +128,6 @@ function create(tag,parent,text,attrs={}){
  for(const [k,v] of Object.entries(attrs))e.setAttribute(k,String(v));
  if(text!==undefined)e.textContent=text;parent.append(e);return e;
 }
-const publicRates={
- statewide:[
-  {area:'Minnesota statewide',year:2022,value:83.6,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/3555af5',source:'Minnesota Department of Education'},
-  {area:'Minnesota statewide',year:2023,value:83.3,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/392e7b7',source:'Minnesota Department of Education'},
-  {area:'Minnesota statewide',year:2024,value:84.2,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/3986df4',source:'Minnesota Department of Education'},
-  {area:'Minnesota statewide',year:2025,value:84.9,digits:1,href:'https://dnr.mn.gov/governor/newsroom/press-releases/?id=1055-738380',source:'Office of the Governor, citing MDE'}
- ],
- northfield:[
-  {area:'Northfield High School',year:2018,value:96,digits:0,href:'https://northfieldschools.org/nfldlead/graduation-rates-its-about-supporting-students/',source:'Northfield Public Schools'},
-  {area:'Minnesota statewide',year:2018,value:83,digits:0,href:'https://northfieldschools.org/nfldlead/graduation-rates-its-about-supporting-students/',source:'Northfield Public Schools, citing statewide results'}
- ]
-};
-const mdeGroupSource='https://content.govdelivery.com/accounts/MNMDE/bulletins/3986df4';
-const groupRows=[
- ['American Indian (state definition)',61.3,62.9],['Asian',85.4,88.1],
- ['Black',72.1,73.9],['Hispanic or Latino',69.2,71.7],
- ['English learners',63.4,67.2],['Students receiving special education services',65.6,67.4]
-];
-for(const [key,year,col] of [['groups23',2023,1],['groups24',2024,2]]){
- publicRates[key]=groupRows.map(g=>({area:g[0],year,value:g[col],digits:1,href:mdeGroupSource,source:'Minnesota Department of Education'}));
-}
-function renderPublic(){
- const mode=$('pub-series').value, list=publicRates[mode], board=$('pub-chart'), table=$('pub-table'); 
- const style=$('pub-style'), trend=style.querySelector('option[value="trend"]');
- trend.disabled=mode!=='statewide';
- if(trend.disabled&&style.value==='trend')style.value='bars';
- const kind=style.value;
- $('pub-trend-wrap').hidden=kind!=='trend';$('pub-axis').hidden=kind==='trend';
- board.classList.toggle('is-trend',kind==='trend');
- board.setAttribute('aria-label',kind==='trend'?'Select a year to inspect the source':'Four-year graduation rate chart. Choose a row for its source.');
- board.replaceChildren();table.replaceChildren();
- const refresh=(r,btn)=>{
-  for(const b of board.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));
-  $('pub-detail').textContent=r.area+' · Class of '+r.year+' · '+r.value.toFixed(r.digits)+'% graduated within four years.';
-  $('pub-source').href=r.href;$('pub-source').textContent=r.source+' ↗';
-  if(kind==='trend')drawPublicTrend(list,r.year,selected=>buttons.get(selected)?.click());
- };
- let defaultButton;const buttons=new Map();
- for(const item of list){
-  const row=create('div',board,undefined,{class:'public-row'});
-  const btn=create('button',row,mode==='statewide'?String(item.year):item.area,{type:'button','aria-pressed':false,'aria-label':item.area+', '+item.year+', '+item.value.toFixed(item.digits)+' percent'});
-  const tr=create('tr',table);
-  const bar=create('div',row,undefined,{class:'public-fill'+(kind==='dots'?' is-dot':''),'aria-hidden':true});
-  const fill=create('span',bar);if(kind==='dots')fill.style.left=item.value+'%';else fill.style.width=item.value+'%';
-  create('strong',row,item.value.toFixed(item.digits)+'%');
-  for(const val of [item.area,item.year,item.value.toFixed(item.digits)+'%'])create('td',tr,val);
-  create('a',create('td',tr),item.source,{class:'pub-source',href:item.href,target:'_blank',rel:'noopener noreferrer'});
-  buttons.set(item.year,btn);btn.onclick=()=>refresh(item,btn);
-  if(!defaultButton||mode==='statewide')defaultButton=btn;
- }
- defaultButton.click();
- $('pub-caution').textContent=mode==='statewide'?'Statewide cohorts as reported in their annual releases. This is a curated snapshot, not a live state feed.':mode==='northfield'?'Historical example, not a current school rating. Both 2018 figures are rounded to whole percentages in the district’s release.':'Selected statewide groups, not all reported groups. Some groups overlap and should not be summed.';
-}
-function drawPublicTrend(rows,selected,choose){
- const svg=$('pub-trend');svg.replaceChildren();
- const add=(tag,attrs,text)=>create(tag,svg,text,attrs);
- const X=i=>94+i*188,Y=v=>237-v*1.95;
- for(const t of [0,25,50,75,100]){
-  add('line',{x1:67,x2:729,y1:Y(t),y2:Y(t),stroke:'#c6d9ef','stroke-dasharray':t?'4 5':'none'});
-  add('text',{x:55,y:Y(t)+5,'text-anchor':'end'},t+'%');
- }
- rows.forEach((r,i)=>{
-  const x=X(i),y=Y(r.value);
-  if(i)add('line',{x1:X(i-1),x2:x,y1:Y(rows[i-1].value),y2:y,stroke:'#245bb8','stroke-width':4,'stroke-linecap':'round'});
- });
- rows.forEach((r,i)=>{
-  const x=X(i),y=Y(r.value);
-  add('text',{x,y:272,'text-anchor':'middle',class:r.year===selected?'axis-emphasis':''},r.year);
-  add('text',{x,y:y-15,'text-anchor':'middle',class:'chart-value'},r.value.toFixed(1)+'%');
-  const dot=add('circle',{cx:x,cy:y,r:r.year===selected?10:7,fill:'#245bb8',stroke:'#fff','stroke-width':2,tabindex:0,role:'button','aria-label':r.year+' · '+r.value.toFixed(1)+' percent'});
-  const handle=()=>{choose(r.year);const replacement=svg.querySelector('[aria-label="'+r.year+' · '+r.value.toFixed(1)+' percent"]');replacement?.focus();};
-  dot.addEventListener('click',handle);dot.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();handle();}});
- });
-}
-$('pub-series').addEventListener('change',renderPublic);
-$('pub-style').addEventListener('change',renderPublic);
-renderPublic();
 const access=$('access-dialog'), roleText={
  'School or district':'An administrator would confirm your organization before granting access to school-level reporting.',
  'Community partner':'Your partnership lead would approve member access and the reporting areas you can use.',
@@ -174,11 +136,11 @@ const access=$('access-dialog'), roleText={
 function openAccess(mode){
  const login=mode==='login', options=$('access-options'), output=$('access-next');
  $('access-title').textContent=login?'Log in to the partner workspace':'Register as an education partner';
- $('access-intro').textContent=login?'A production workspace would use your organization’s sign-in. This public site is open without an account.':'A production workspace would route registration to an organization administrator for approval.';
+ $('access-intro').textContent=login?'This site opens a simulated workspace without an account. Production access would use your organization’s sign-in.':'A production workspace would route registration to an organization administrator for approval.';
  options.replaceChildren();output.textContent='';
  if(login){
-  const b=create('button',options,'Preview organization sign-in',{type:'button',class:'action primary'});
-  b.onclick=()=>output.textContent='Production step: your organization’s identity provider would verify you, then return you to the workspace. No sign-in has happened.';
+  const b=create('button',options,'Open simulated member workspace',{type:'button',class:'action primary'});
+  b.onclick=()=>{access.close();const t=document.getElementById('epcw-toggle');if(t.getAttribute('aria-expanded')==='false')t.click();t.focus();document.getElementById('epc-workspace').scrollIntoView({block:'start'});};
  }else{
   const label=create('label',options,'Choose a role to see the access process',{class:'access-role',for:'access-role'});
   const roles=create('select',label,undefined,{id:'access-role'});
@@ -190,4 +152,263 @@ function openAccess(mode){
 }
 for(const button of document.querySelectorAll('[data-access]'))button.addEventListener('click',()=>openAccess(button.dataset.access));
 $('close-access').onclick=()=>access.close();
+</script><script>
+(() => {
+'use strict';
+const by = id => document.getElementById('epcw-' + id);
+const toggle = by('toggle'); if (!toggle) return;
+const el = (tag,text) => {const n=document.createElement(tag);if(text!==undefined)n.textContent=text;return n;};
+const button = (name,fn) => {const n=el('button',name);n.type='button';n.className='action';n.addEventListener('click',fn);return n;};
+const opts = (control,labels) => labels.forEach(label=>control.append(el('option',label)));
+opts(by('indicator'),['Four-year graduation','Consistent attendance','Third-grade reading','Public pre-K participation','Kindergarten readiness','College enrollment','Developmental education']);
+opts(by('geography'),['Minnesota statewide','Austin Aspires','Children First','Cradle 2 Career','Generation Next','Northfield Promise','Northside Achievement Zone','Partner for Student Success','RiseUp Partnership','Saint Paul Promise Neighborhood']);
+window.addEventListener('pathways:selection',e=>{
+ const {indicator,geography,period}=e.detail||{};
+ for(const [id,value] of [['indicator',indicator],['geography',geography]])if(Array.from(by(id).options).some(o=>o.value===value))by(id).value=value;
+ if(typeof period==='string'||typeof period==='number')by('period').value=String(period).slice(0,22);
+});
+toggle.onclick=()=>{const opening=by('body').hidden;by('body').hidden=!opening;toggle.setAttribute('aria-expanded',String(opening));toggle.textContent=opening?'Close simulated workspace':'Open simulated workspace'; if(opening)tabs.find(t=>t.getAttribute('aria-selected')==='true').focus();};
+const keys=['notes','queue','handoff'];const tabs=keys.map(k=>by('tab-'+k));
+function tabAt(i){keys.forEach((k,j)=>{tabs[j].tabIndex=i===j?0:-1;tabs[j].setAttribute('aria-selected',String(i===j));by(k).hidden=i!==j;});tabs[i].focus();}
+tabs.forEach((b,i)=>{b.onclick=()=>tabAt(i);b.onkeydown=e=>{const target={ArrowRight:(i+1)%3,ArrowLeft:(i+2)%3,Home:0,End:2}[e.key];if(target!==undefined){e.preventDefault();tabAt(target);}};});
+const key='pathways-atlas:epc-sim-notes:v1';
+let notes=[],editing=null,storageOK=true;
+function valid(n){return n&&typeof n.id==='string'&&['indicator','geography','period','message'].every(k=>typeof n[k]==='string');}
+try{const raw=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(raw))notes=raw.filter(valid).slice(0,40);}catch{storageOK=false;}
+const say=msg=>by('feedback').textContent=msg;
+const persisted=()=>{try{localStorage.setItem(key,JSON.stringify(notes));storageOK=true;}catch{storageOK=false;}};
+function clearEdit(){editing=null;by('text').value='';by('cancel').hidden=true;by('save').textContent='Save on this browser';}
+function renderNotes(){
+ const list=by('entries');list.replaceChildren();
+ if(!notes.length)list.append(el('li','No local annotations yet.'));
+ notes.forEach(n=>{
+  const li=el('li'),card=el('article'),title=el('strong',n.indicator+' · '+n.geography+' · '+n.period),body=el('p',n.message),actions=el('div');body.className='epcw-content';actions.className='actions';
+  actions.append(button('Edit',()=>{editing=n.id;by('indicator').value=n.indicator;by('geography').value=n.geography;by('period').value=n.period;by('text').value=n.message;by('cancel').hidden=false;by('save').textContent='Save changes';by('text').focus();say('Editing a local annotation.');}),button('Delete',()=>{
+    notes=notes.filter(x=>x.id!==n.id);if(editing===n.id)clearEdit();persisted();renderNotes();by('save').focus();say(storageOK?'Annotation deleted.':'Removed for this visit only. Persistent storage is unavailable.');
+  }));
+  card.append(title,body,actions);li.append(card);list.append(li);
+ });
+}
+by('cancel').onclick=()=>{clearEdit();say('Edit canceled.');by('text').focus();};
+by('save').onclick=()=>{
+ const message=by('text').value.trim(),period=by('period').value.trim(),indicator=by('indicator').value,geography=by('geography').value;
+ if(!/^[0-9][0-9A-Za-z .–\/-]{2,21}$/.test(period)||!message||message.length>480||!indicator||!geography){say('Choose an indicator and geography, then enter a reporting period and a short fictional note.');return;}
+ if(!editing&&notes.length>=40){say('The local demo holds up to 40 notes. Delete one before adding another.');return;}
+ const id=editing||String(Date.now())+'-'+Math.random().toString(36).slice(2,9), record={id,indicator,geography,period,message};
+ notes=editing?notes.map(x=>x.id===editing?record:x):[record,...notes];persisted();clearEdit();renderNotes();say(storageOK?'Saved on this browser only.':'Saved for this visit only: persistent storage is unavailable.');
+};
+renderNotes();if(!storageOK)say('Persistent storage is unavailable on this browser.');
+const rows=[
+ {tier:1,title:'Graduation release',desc:'MDE public file: confirm school year, approved published groups, and direct source link.',state:'Needs review'},
+ {tier:1,title:'Reading proficiency release',desc:'MDE public file: confirm grade, test edition, and denominator. Document any break in the trend.',state:'Needs review'},
+ {tier:2,title:'Postsecondary transition cut',desc:'SLEDS aggregate request: ask the source owner which cohort window and geography can be reported.',state:'Awaiting source'},
+ {tier:2,title:'Early childhood participation cut',desc:'ECLDS aggregate request: confirm program definition, age coverage, participation unit, and approved geography.',state:'Awaiting source'},
+ {tier:3,title:'Neighborhood-to-workforce linkage',desc:'Requires an approved agreement and restricted access before intake. Never include individual records in this demo.',state:'Not eligible in Year 1'}
+];
+const tierNames=['','Public bulk download','Standard aggregate agency request','Future agreement or secure access'];
+function renderQueue(){
+ const box=by('cards'), filter=by('filter').value;box.replaceChildren();
+ rows.filter(r=>filter==='all'||r.tier===Number(filter)).forEach((r,i)=>{
+  const card=el('article'),state=el('span',r.state);state.className='epcw-status';state.setAttribute('aria-live','polite');
+  const check=el('input'),label=el('label'),action=button('Approve in simulation',()=>{r.state='Simulated approval';state.textContent=r.state;action.disabled=true;check.disabled=true;by('queue-msg').textContent=r.title+' approved for this preview only.';});
+  check.type='checkbox';label.append(check,document.createTextNode(' I checked source, geography, and privacy'));action.disabled=true;
+  check.onchange=()=>{action.disabled=!check.checked;};card.append(el('p','Tier '+r.tier+' · '+tierNames[r.tier]),el('h3',r.title),el('p',r.desc),state);
+  if(r.state==='Needs review'){const group=el('div');group.className='actions';group.append(label,action);card.append(group);}
+  if(r.tier===2&&r.state==='Awaiting source'){const group=el('div');group.className='actions';group.append(button('Simulate aggregate receipt',()=>{r.state='Needs review';renderQueue();by('queue-msg').textContent=r.title+' received in the simulation; checks are still required.';by('filter').focus();}));card.append(group);}
+  box.append(card);
+ });
+}
+by('filter').onchange=renderQueue;renderQueue();
+function estimate(){const n=Number(by('cadence').value);by('estimate').textContent=n+' cycles × 2 hours + 4 annual hours = about '+(n*2+4)+' staff hours per year for review and release.';}
+by('cadence').onchange=estimate;estimate();
+})();
+
+</script><script>
+(async()=>{
+const q=id=>document.getElementById(id);
+const html=(tag,p,t,attrs={})=>{const n=document.createElement(tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(t!==undefined)n.textContent=t;p.append(n);return n;};
+const link=(p,name,url)=>html('a',p,name,{href:url,target:'_blank',rel:'noopener noreferrer',class:'pub-source'});
+const clear=n=>n.replaceChildren();
+const status={verified_published:'Published public data',illustrative_prototype:'Illustrative prototype',suppressed:'Suppressed at source',pending_agency_pull:'Pending agency pull'};
+const groupNames=['All students','American Indian (state definition)','Asian','Black','Hispanic or Latino','Two or more races','White','English learners','Special education','Free or reduced-price meals','Voluntary Pre-K','All graduates in covered institutions'];
+const field=['indicator','geography','period','group','scope','value','status','release','source','benchmark'];
+const res=await Promise.all(['indicators','communities','observations','roadmap'].map(async k=>{
+ const response=await fetch('data/'+k+'.json?build=coalition1',{credentials:'omit'});
+ if(!response.ok)throw Error(k+' could not load');
+ const body=await response.json();
+ if(body.schemaVersion!=='1.0.0'||!Array.isArray(body[k]))throw Error(k+' format not supported');
+ return body[k];
+}));
+const [indicators,communities,observations,roadmap]=res;
+const indBy=new Map(indicators.map(x=>[x.id,x])),geoBy=new Map(communities.map(x=>[x.id,x]));
+for(const r of observations)if(!field.every(k=>Object.hasOwn(r,k))||!indBy.has(r.indicator)||!geoBy.has(r.geography)||!Object.hasOwn(status,r.status)
+ ||(r.value!==null&&(!Number.isFinite(r.value)||r.value<0||(indBy.get(r.indicator).unit==='%'&&r.value>100)))
+ ||(r.status==='verified_published'&&(!r.source.startsWith('https://')||r.value===null))
+ ||(r.status==='suppressed'&&r.value!==null))throw Error('An observation failed release validation');
+const order=(a,b)=>String(a).localeCompare(String(b),undefined,{numeric:true});
+let chosen='grad', latest=[];
+function options(sel,arr,want){clear(sel);for(const [v,label] of arr)html('option',sel,label,{value:v});if(arr.some(([v])=>v===want))sel.value=want;}
+function format(r,unit){
+ if(!r||r.value===null)return '—';
+ const number=r.value.toLocaleString('en-US',{minimumFractionDigits:r.digits,maximumFractionDigits:r.digits});
+ return (r.qualifier?.startsWith('At least')?'≥':'')+number+(unit==='%'?'%':' seats');
+}
+function dataFor(k){return observations.filter(r=>r.indicator===k);}
+function permitted(r){return r.status!=='illustrative_prototype'||q('coal-illustrate').checked;}
+const ribbon=q('coal-indicators'),stageNames=[...new Set(indicators.map(x=>x.stage))];
+for(const stage of stageNames){const card=html('div',ribbon,undefined,{class:'coal-stage'});html('h3',card,stage);for(const m of indicators.filter(x=>x.stage===stage)){
+ const b=html('button',card,m.name,{type:'button','data-ind':m.id,'aria-pressed':String(m.id===chosen)});
+ html('small',b,dataFor(m.id).some(x=>x.status==='verified_published')?'Public sample loaded':'Source identified · data pending');
+ b.onclick=()=>{chosen=m.id;syncOptions(true);render();};
+}}
+const gopts=communities.map(x=>[x.id,x.name]);
+options(q('coal-geo'),gopts,'mn');
+function syncOptions(reset=false){
+ const g=q('coal-geo').value;const peer=q('coal-peer').value;
+ options(q('coal-peer'),[['','None'],...gopts.filter(x=>x[0]!==g)],reset||peer===g?(g==='mn'?'':'mn'):peer);
+ if(g!=='mn'&&!peer&&q('coal-peer').previousGeo!==g)q('coal-peer').value='mn';
+ q('coal-peer').previousGeo=g;
+ const values=dataFor(chosen).filter(permitted);
+ const groups=[...new Set(values.map(r=>r.group))];
+ const oldGroup=q('coal-group').value;
+ if(chosen==='grad')for(const n of groupNames.slice(0,10))if(!groups.includes(n))groups.push(n);
+ options(q('coal-group'),(groups.length?groups:['All students']).map(n=>[n,n]),reset?groups[0]:oldGroup);
+ const prev=q('coal-period').value,group=q('coal-group').value,p=q('coal-peer').value;
+ const years=[...new Set(values.filter(r=>r.group===group&&(r.geography===g||r.geography===p)).map(r=>r.period))].sort(order).reverse();
+ options(q('coal-period'),[['latest','Latest available'],['all','All periods'],...years.map(y=>[y,y])],reset?'latest':prev);
+}
+syncOptions(true);
+const areaLabel=r=>geoBy.get(r.geography).name+(r.scope.startsWith('Statewide')?'':' · '+r.scope);
+function boundary(target,id){
+ if(!id)return;const geo=geoBy.get(id),b=html('div',target,undefined,{class:'coal-boundary'});
+ html('strong',b,geo.name);html('b',b,geo.fit,{class:'coal-tag'});html('p',b,geo.geography+' — '+geo.note);link(b,'Reporting context ↗',geo.source);
+}
+function renderMethod(meta){
+ const div=q('coal-method');clear(div);
+ if(q('coal-role').value!=='technical'){div.hidden=true;return;}div.hidden=false;
+ html('strong',div,'Data Committee notes · '+meta.steward);
+ const grid=html('div',div,undefined,{class:'coal-method-grid'});
+ for(const [name,val] of [['Numerator',meta.numerator],['Denominator',meta.denominator],['Cohort / observation window',meta.window],['Release frequency',meta.refresh]]){
+  const t=html('p',grid);html('strong',t,name+': ');t.append(document.createTextNode(val));}
+ html('p',div,meta.note+' For protected results use the publisher’s suppression policy; distinguish missing, pending, and suppressed values.',{class:'coal-footnote'});
+ const refs=html('div',div,undefined,{class:'doclinks'});
+ link(refs,'Agency source ↗',meta.source);link(refs,'JSON schema ↗','data/schema.json');link(refs,'Observations JSON ↗','data/observations.json');
+ link(refs,'Indicators JSON ↗','data/indicators.json');link(refs,'Community crosswalk JSON ↗','data/communities.json');
+}
+function current(){
+ const meta=indBy.get(chosen),g=q('coal-geo').value,p=q('coal-peer').value,group=q('coal-group').value;
+ const opt=q('coal-period').value,style=q('coal-style').value;
+ const rows=dataFor(chosen).filter(r=>permitted(r)&&(r.geography===g||r.geography===p)&&r.group===group);
+ const byDate=[...new Set(rows.map(r=>r.period))].sort(order);
+ const primaryDates=rows.filter(r=>r.geography===g).map(r=>r.period).sort(order);
+ const period=opt==='latest'?(primaryDates.at(-1)||byDate.at(-1)||'latest available'):opt;
+ const filtered=rows.filter(r=>opt==='all'||r.period===period);
+ return {meta,g,p,group,opt,style,rows,filtered,period};
+}
+function takeaway(sel){
+ const {meta,g,p,rows,filtered,period,group}=sel;
+ const main=filtered.filter(r=>r.geography===g&&r.status==='verified_published').sort((a,b)=>order(a.period,b.period)).at(-1);
+ if(!main)return 'No verified result for '+geoBy.get(g).name+' in this selection. A benchmark, if shown, is context only. Ask the source owner for the correct geography and cohort.';
+ let lead=areaLabel(main)+' reported '+format(main,meta.unit)+' in '+main.period+'.';
+ const peer=filtered.find(r=>r.geography===p&&r.period===main.period&&r.status==='verified_published'&&r.benchmark);
+ if(peer&&main.benchmark&&meta.unit==='%'&&(main.geography==='mn'||peer.geography==='mn')){
+  const dia=+(main.value-peer.value).toFixed(1);
+  lead+=' '+(dia===0?'It matches':Math.abs(dia).toFixed(1)+' percentage points '+(dia>0?'above':'below'))+' the '+(peer.geography==='mn'?'Minnesota statewide rate.':'selected district benchmark.');}
+ const prev=rows.filter(r=>r.geography===g&&r.status==='verified_published'&&r.scope===main.scope&&order(r.period,main.period)<0).sort((a,b)=>order(a.period,b.period)).at(-1);
+ if(prev&&sel.opt==='all'&&meta.unit==='%'){const diff=+(main.value-prev.value).toFixed(1);
+  lead+=' '+(diff===0?'Unchanged':(diff>0?'Up ':'Down ')+Math.abs(diff).toFixed(1)+' points')+' from '+prev.period+'.';}
+ if(chosen==='grad'&&g==='mn'&&group==='All students'){
+  const groups=observations.filter(r=>r.indicator===chosen&&r.geography===g&&r.period===main.period&&r.group!=='All students'&&r.status==='verified_published');
+  if(groups.length>1){
+   groups.sort((a,b)=>a.value-b.value);lead+=' Among the included published groups, the largest displayed spread is '+(groups.at(-1).value-groups[0].value).toFixed(1)+' points ('+groups[0].group+' and '+groups.at(-1).group+'). Groups may overlap.';
+  }else lead+=' No subgroup spread is calculated for this period because the required rows are not loaded.';
+ }
+ return lead;
+}
+const svgNS='http://www.w3.org/2000/svg';
+function plot(sel, rows){
+ const {meta,style,g,p,opt}=sel,svg=q('coal-chart');clear(svg);
+ function add(t,attrs,text){const e=document.createElementNS(svgNS,t);for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);if(text!==undefined)e.textContent=text;svg.append(e);return e;}
+ const records=rows.filter(r=>r.value!==null&&r.status!=='suppressed');
+ if(!records.length){add('text',{x:380,y:153,'text-anchor':'middle',class:'chart-name'},'No plotted values for this selection');return;}
+ const max=meta.unit==='%'?100:Math.ceil(Math.max(...records.map(r=>r.value))/10000)*10000;
+ const colors=['#245bb8','#08788c'],c=r=>colors[r.geography===g?0:1];
+ const label=r=>geoBy.get(r.geography).name+' · '+r.period+' · '+format(r,meta.unit)+(r.status==='illustrative_prototype'?' · illustrative':'');
+ const display=(el,r)=>{el.setAttribute('tabindex',0);el.setAttribute('role','button');el.setAttribute('aria-label',label(r));const show=()=>{q('coal-point').textContent=label(r);};['focus','click','pointerenter'].forEach(e=>el.addEventListener(e,show));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show();}});};
+ const numeric=records.every(r=>/^\d{4}$/.test(r.period));
+ if(style==='line'&&opt==='all'&&numeric&&new Set(records.map(r=>r.period)).size>1){
+  const ys=records.map(r=>+r.period),lo=Math.min(...ys),hi=Math.max(...ys);
+  const X=v=>80+(+v-lo)/(hi-lo)*625,Y=v=>246-v/max*215;
+  for(let t=0;t<=4;t++){const v=max*t/4;add('line',{x1:78,x2:717,y1:Y(v),y2:Y(v),stroke:'#c9d9ef','stroke-dasharray':'4 5'});add('text',{x:69,y:Y(v)+5,'text-anchor':'end'},v.toLocaleString()+(meta.unit==='%'?'%':''));}
+  for(const yr of [...new Set(ys)].sort((a,b)=>a-b))add('text',{x:X(yr),y:274,'text-anchor':'middle'},yr);
+  for(const id of [g,p]){const seq=records.filter(r=>r.geography===id).sort((a,b)=>order(a.period,b.period));for(let i=1;i<seq.length;i++){const a=seq[i-1],b=seq[i];if(+b.period-+a.period!==1||a.scope!==b.scope||a.status!==b.status)continue;add('line',{x1:X(a.period),x2:X(b.period),y1:Y(a.value),y2:Y(b.value),stroke:c(b),'stroke-width':3,'stroke-dasharray':id===p?'7 4':'none'});}
+   for(const r of seq)display(add('circle',{cx:X(r.period),cy:Y(r.value),r:8,fill:c(r),stroke:'#fff','stroke-width':2}),r);}
+  return;
+ }
+ const sample=records.slice(-8), X=v=>214+v/max*470, h=Math.min(58,235/sample.length);
+ for(let t=0;t<=4;t++){const v=max*t/4;add('line',{x1:X(v),x2:X(v),y1:20,y2:265,stroke:'#cfdfef','stroke-dasharray':'4 5'});add('text',{x:X(v),y:287,'text-anchor':'middle'},v.toLocaleString()+(meta.unit==='%'?'%':''));}
+ sample.forEach((r,i)=>{const y=37+i*h;const plain=geoBy.get(r.geography).name, short=(plain.length>22?plain.slice(0,20)+'…':plain)+' '+r.period;
+  add('text',{x:14,y:y+5,class:'chart-name'},short);
+  const dot=style==='dots';
+  const el=dot?add('circle',{cx:X(r.value),cy:y,r:8,fill:c(r),stroke:'#fff','stroke-width':2}):add('rect',{x:X(0),y:y-9,width:Math.max(2,X(r.value)-X(0)),height:18,rx:6,fill:c(r),opacity:r.status==='illustrative_prototype'?.56:1});
+  display(el,r);add('text',{x:Math.min(X(r.value)+11,700),y:y+5,class:'chart-value'},format(r,meta.unit));});
+}
+function writeRows(target,rows,meta){
+ clear(target);
+ for(const r of rows){
+  const tr=html('tr',target);html('td',tr,areaLabel(r));html('td',tr,r.period);html('td',tr,r.group);
+  const value=html('td',tr);
+  if(r.value===null&&r.status==='illustrative_prototype')html('span',value,'Suppressed for student privacy',{class:'coal-mask',title:'Illustrative n < 10; not a real cell. No count or percentage exposed.'});
+  else if(r.status==='suppressed')html('span',value,'Suppressed at source',{class:'coal-mask'});
+  else value.textContent=format(r,meta.unit);
+  const cell=html('td',tr);html('span',cell,status[r.status],{class:'coal-tag'+(r.status==='illustrative_prototype'?' coal-illustrative':'')});
+  if(r.qualifier)html('p',cell,r.qualifier,{class:'coal-footnote'});
+  if(r.source){cell.append(document.createTextNode(' '));link(cell,'Source ↗',r.source);}
+ }
+ if(!rows.length){const tr=html('tr',target);html('td',tr,'No selected records loaded. This does not indicate zero.',{colspan:5});}
+}
+function render(){
+ const sel=current(),{meta,g,p,filtered,period,opt}=sel;latest=filtered;
+ const bounds=q('coal-boundaries');clear(bounds);boundary(bounds,g);boundary(bounds,p);
+ q('coal-release').textContent='Release: '+([...new Set(filtered.filter(r=>r.status==='verified_published').map(r=>r.release))].join(' · ')||'no verified release for this selection');
+ q('coal-chart-title').textContent=meta.name+' · '+(opt==='all'?'all available periods':period);
+ q('coal-chart-note').textContent=(sel.style==='line'?(sel.opt==='all'?'Trend points connect only for adjacent years with the same reporting scope. ':'Choose All periods to draw a trend. '):'')+(meta.unit==='%'?'Percent · full 0–100 scale.':'Seats · counts, not rates.')+' '+(filtered.some(r=>r.status==='illustrative_prototype')?'Visible examples are marked illustrative and excluded from comparisons.':'');
+ q('coal-takeaway').textContent=takeaway(sel);
+ renderMethod(meta);
+ writeRows(q('coal-table'),filtered,meta);plot(sel,filtered);
+ q('coal-point').textContent='Focus or tap a mark for details. Missing and suppressed values do not appear in the chart.';
+ for(const b of ribbon.querySelectorAll('[data-ind]'))b.setAttribute('aria-pressed',String(b.dataset.ind===chosen));
+ q('coal-csv').disabled=!filtered.length;
+ window.dispatchEvent(new CustomEvent('pathways:selection',{detail:{indicator:meta.name,geography:geoBy.get(g).name,period}}));
+}
+const dlg=q('coal-road-dialog');
+for(const item of roadmap){
+ const b=html('button',q('coal-roads'),undefined,{type:'button',class:'resource coal-road-btn'});
+ html('span',b,item.phase,{class:'coal-tag'});html('h3',b,item.name);html('p',b,item.availability);
+ b.onclick=()=>{const body=q('coal-road-body');clear(body);html('h2',body,item.name,{id:'coal-road-dialog-title'});
+  html('p',body,item.context);link(body,'Statutory context ↗',item.contextUrl);
+  html('p',body,item.steward+' · '+item.availability);
+  html('p',body,item.reason);link(body,'Target data source ↗',item.source);
+  dlg.showModal();q('coal-road-close').focus();};
+}
+q('coal-road-close').onclick=()=>dlg.close();
+for(const id of ['coal-geo','coal-peer','coal-group','coal-illustrate'])q(id).addEventListener('change',()=>{syncOptions(false);render();});
+for(const id of ['coal-style','coal-period','coal-role'])q(id).addEventListener('change',()=>{if(id==='coal-style'&&q(id).value==='line')q('coal-period').value='all';render();});
+function csvEscape(val){let s=String(val??'');if(/^[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';}
+q('coal-csv').onclick=()=>{
+ const txt=[field.join(','),...latest.map(r=>field.map(k=>csvEscape(r[k])).join(','))].join('\n')+'\n';
+ const url=URL.createObjectURL(new Blob([txt],{type:'text/csv'})),a=html('a',document.body,undefined,{href:url,download:'pathways-atlas-selection.csv'});a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+};
+q('coal-print').onclick=()=>{
+ const frame=q('coal-print-page'),sel=current();clear(frame);
+ html('h2',frame,'Pathways Atlas · Coalition brief');html('p',frame,q('coal-chart-title').textContent+' / '+sel.group);
+ html('p',frame,takeaway(sel));const table=html('table',frame),head=html('tr',html('thead',table));
+ for(const v of ['Reporting area','Period','Group','Result','Status / source'])html('th',head,v,{scope:'col'});
+ writeRows(html('tbody',table),sel.filtered.slice(-6),sel.meta);
+ html('p',frame,'Public rates are reproduced as published. Illustrative rows, if selected, are visibly marked and excluded from conclusions. The chart scope may not represent the full partnership footprint. For more rows, use the full CSV export.');
+ window.print();
+};
+q('coal-load').hidden=true;render();
+})().catch(e=>{document.getElementById('coal-load').textContent='The data release did not load or failed validation. Refresh to retry; no results are shown for an unverified release.';console.error(e);});
+
 </script></body></html>
