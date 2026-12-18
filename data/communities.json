@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "communities": [
+    {
+      "id": "mn",
+      "name": "Minnesota statewide",
+      "fit": "Statewide benchmark",
+      "geography": "Minnesota",
+      "note": "Statewide reporting context. Use only a matching measure, population, and period for a benchmark.",
+      "source": "https://rc.education.mn.gov/"
+    },
+    {
+      "id": "austin",
+      "name": "Austin Aspires",
+      "fit": "District-Aligned",
+      "geography": "Austin Public Schools · ISD 492 candidate",
+      "note": "District-aligned is a proposed reporting unit, not a claim that every partnership participant falls within the district.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "children",
+      "name": "Children First",
+      "fit": "Multi-District Aggregation",
+      "geography": "West Metro · St. Louis Park and Hopkins candidate districts",
+      "note": "Verify coverage with the partnership. Combine approved numerator and denominator counts for nonoverlapping areas; do not average district rates.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "rochester",
+      "name": "Cradle 2 Career",
+      "fit": "District-Aligned",
+      "geography": "Rochester Public Schools · ISD 535 candidate",
+      "note": "A district report excludes other parts of the Rochester/Olmsted partnership footprint. Label the actual district or school whenever used.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "generation",
+      "name": "Generation Next",
+      "fit": "Multi-District Aggregation",
+      "geography": "Minneapolis and Saint Paul candidate districts",
+      "note": "Agree which districts, schools and cohorts count and avoid duplication. Do not treat the cities and school districts as interchangeable.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "northfield",
+      "name": "Northfield Promise / HCI",
+      "fit": "District-Aligned",
+      "geography": "Northfield Public Schools · ISD 659 candidate",
+      "note": "This prototype has a 2018 Northfield High School snapshot. It is school-level, not a district or Rice County figure.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "naz",
+      "name": "Northside Achievement Zone",
+      "fit": "Neighborhood / Catchment Proxy",
+      "geography": "North Minneapolis · neighborhood footprint",
+      "note": "A feeder school, ZIP code or tract is not the partner footprint. Use a proxy only after approval and label who is included; no proxy rate is assumed here.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "stcloud",
+      "name": "Partner for Student Success / United Way of Central MN",
+      "fit": "Multi-District Aggregation",
+      "geography": "St. Cloud area · ISD 742 is one candidate",
+      "note": "Confirm the full partner footprint and effective year. ISD 742 alone does not establish the coverage of the St. Cloud-area partnership.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "riseup",
+      "name": "RiseUp Partnership",
+      "fit": "District-Aligned",
+      "geography": "Red Wing Public Schools · ISD 256 candidate",
+      "note": "The partner serves a broader Goodhue County area. If used, a Red Wing rate must be described as a district observation, not a county outcome.",
+      "source": "https://www.epc-mn.org/epc-members"
+    },
+    {
+      "id": "sppn",
+      "name": "Saint Paul Promise Neighborhood",
+      "fit": "Neighborhood / Catchment Proxy",
+      "geography": "Saint Paul · Frogtown and Summit-University candidate footprint",
+      "note": "Use approved tract, ZIP or feeder-school mappings only as explicitly labeled proxies. No neighborhood percentage is inferred from district totals.",
+      "source": "https://www.epc-mn.org/epc-members"
+    }
+  ]
+}
