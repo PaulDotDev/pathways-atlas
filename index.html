@@ -22,10 +22,12 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 @media(prefers-reduced-motion:no-preference){button,.school{transition:background-color .15s,box-shadow .15s}}
 .graph-select{display:grid;gap:4px;font-size:.78rem;font-weight:850;min-width:min(100%,190px)}.chart-surface{border-radius:21px;overflow:hidden;background:linear-gradient(177deg,#f7fcff,#ebf5ff);border:1px solid #d5e6f8;margin-top:10px}.chart text{fill:#416087}.chart text.axis-emphasis{fill:#133776;font-weight:850}.chart .chart-name{font-weight:800;fill:#17355f}.chart .chart-value{font-weight:850;fill:#17355f}.tooltip{margin-top:8px;padding:6px 2px}.chart [tabindex]{cursor:pointer}.chart [tabindex]:focus{stroke:#0d2350;stroke-width:4}.legend span:first-child:before{background:#245bb8}.legend span+span:before{background:#078298}.chart svg{overflow:visible}
 @media(max-width:600px){.chart text{font-size:20px}.chart .chart-value,.chart .chart-name{font-size:21px}}
+.public-banner{padding:18px;border:1px solid #c3dcef;border-radius:18px;background:linear-gradient(117deg,#ecf7ff,#f7fcff);margin:14px 0}.public-banner strong{font-family:Outfit,sans-serif;font-size:1.1rem}.public-badge{display:inline-block;padding:6px 10px;border-radius:999px;background:#def3ef;color:#145348;font-weight:850;letter-spacing:.08em;text-transform:uppercase;font-size:.69rem}.public-rows{display:grid;gap:9px;padding:5px 0 10px}.public-row{display:grid;grid-template-columns:minmax(85px,1fr) minmax(65px,3.7fr) 61px;align-items:center;gap:10px}.public-row button{color:#143867;background:#f1f8ff;border:1px solid #bfd8ef;border-radius:11px;text-align:left;padding:7px 10px;font-weight:800}.public-row button[aria-pressed=true]{border-color:#2e68b0;background:#deeeff}.public-fill{background:#e7f1fc;border-radius:999px;height:14px;overflow:hidden}.public-fill span{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#5da4ee,#275ab0)}.public-row strong{font:650 1.15rem Outfit,sans-serif;text-align:right}.pub-axis{display:flex;justify-content:space-between;color:#435f83;font-size:.76rem;margin:0 71px 0 calc(21% + 8px)}.public-details{margin-top:14px}.pub-source{color:#154887;font-weight:800}.public-caution{margin-top:10px}.public-choose{min-width:min(100%,270px)}
+@media(max-width:530px){.public-row{grid-template-columns:minmax(88px,1.2fr) minmax(50px,2fr) 52px;gap:6px}.public-row button{font-size:.77rem}.pub-axis{margin-left:35%;margin-right:58px}}
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="mast"><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</div><span class="pill">Synthetic data demo</span></div></header>
-<section class="hero"><div class="wrap hero-grid"><div><p class="kicker">A Minnesota education data concept</p><h1>Every student has <span>a next step.</span></h1><p>See how students move from high school to college. Explore two sample schools, then try a data refresh and see what happens behind the scenes.</p><div class="hero-tools"><button id="hero-explore">Explore schools ↓</button><span class="safeflag">No real student records</span></div></div>
+<section class="hero"><div class="wrap hero-grid"><div><p class="kicker">A Minnesota education data concept</p><h1>Every student has <span>a next step.</span></h1><p>See how students move from high school to college. Explore fictional schools, look up published Minnesota graduation figures, or test a data refresh.</p><div class="hero-tools"><button id="hero-explore">Explore schools ↓</button><span class="safeflag">No real student records</span></div></div>
 <svg class="illustration" viewBox="0 0 480 310" aria-hidden="true"><defs><linearGradient id="card-bg" x2="1" y2="1"><stop stop-color="#e6f9ff"/><stop offset="1" stop-color="#9fd9ff"/></linearGradient></defs>
 <rect x="18" y="13" width="444" height="284" rx="34" fill="#70baee" opacity=".34"/><rect x="36" y="29" width="408" height="251" rx="31" fill="url(#card-bg)"/>
 <circle cx="359" cy="98" r="48" fill="#f2fbff" opacity=".75"/><path d="M36 185q75-42 153 2t156-1q54-28 99-10v73q0 31-31 31H67q-31 0-31-31z" fill="#8dc9f2"/>
@@ -35,7 +37,7 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 <path d="M359 54l4 17 15-8-8 15 17 4-17 4 8 15-15-8-4 17-4-17-15 8 8-15-17-4 17-4-8-15 15 8z" fill="#fff"/>
 <circle cx="71" cy="236" r="8" fill="#fff" stroke="#154778" stroke-width="4"/><circle cx="286" cy="226" r="8" fill="#fff" stroke="#154778" stroke-width="4"/></svg></div></section>
 <main class="wrap" id="main">
-<nav class="tabs" aria-label="Dashboard views"><button id="explore-btn" type="button" aria-pressed="true" aria-controls="explore">Explore schools</button><button id="lab-btn" type="button" aria-pressed="false" aria-controls="lab">Data test lab</button><button id="pipeline-btn" type="button" aria-pressed="false" aria-controls="pipeline-view">AWS pipeline</button><button id="handoff-btn" type="button" aria-pressed="false" aria-controls="handoff">Pilot &amp; handoff</button></nav>
+<nav class="tabs" aria-label="Dashboard views"><button id="explore-btn" type="button" aria-pressed="true" aria-controls="explore">Explore schools</button><button id="public-btn" type="button" aria-pressed="false" aria-controls="mn-public">Minnesota public data</button><button id="lab-btn" type="button" aria-pressed="false" aria-controls="lab">Data test lab</button><button id="pipeline-btn" type="button" aria-pressed="false" aria-controls="pipeline-view">AWS pipeline</button><button id="handoff-btn" type="button" aria-pressed="false" aria-controls="handoff">Pilot &amp; handoff</button></nav>
 <section id="explore" aria-labelledby="explore-title">
 <div class="panel"><div class="section-head"><div><p class="kicker">01 / Outcomes</p><h2 id="explore-title">Compare schools</h2></div><span class="label" id="dataset-label">Built-in sample</span></div>
 <div class="school-grid" aria-label="School focus">
@@ -50,7 +52,16 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 <section id="lab" hidden aria-labelledby="lab-title"><div class="panel"><p class="kicker">02 / Sandbox</p><h2 id="lab-title">Test a synthetic data release</h2><p class="note">Enter only fictional, aggregate counts. Do not paste or upload student records, names, IDs, or other personal information. Processing stays in this tab; the page sends no entries to a server and does not save them.</p>
 <div class="columns"><div><label for="csv"><strong>Aggregate CSV</strong></label><p class="muted">Strict format: no quoted fields. Up to 200 rows.</p><div class="actions"><button class="action" id="clean">Clean example</button><button class="action" id="small">Small cohort</button><button class="action" id="invalid">Invalid example</button></div><textarea id="csv" spellcheck="false" autocapitalize="off" maxlength="30000" aria-describedby="csv-help"></textarea><p id="csv-help" class="muted">Use the two fictional schools. Choose “Validate & preview” to test the release.</p><div class="actions"><button class="action primary" id="run">Validate & preview</button><button class="action" id="reset">Reset to built-in sample</button></div></div>
 <div><strong>Release report</strong><div id="result" class="result note" role="status" aria-live="polite">Load an example or paste synthetic aggregate data.</div><button class="action" id="open-preview" hidden>Open outcome preview</button><details open><summary>What gets checked?</summary><p class="muted">Exact headers, allowed schools and indicators, valid periods and counts, unique keys, and illustrative small-cell suppression. A failed release leaves the last valid dashboard in place.</p></details></div></div></div></section>
-<footer>Pathways Atlas is an independent concept demo. No official statistics, student records, or organizational endorsement are represented.</footer>
+<footer>Pathways Atlas is an independent concept demo. Public statistics appear only in Minnesota public data. No student records or organizational endorsement are represented.</footer>
+<section id="mn-public" aria-labelledby="mn-title" hidden>
+<div class="panel"><div class="section-head"><div><p class="kicker">Minnesota in focus</p><h2 id="mn-title">High school graduation in Minnesota</h2></div><span class="public-badge">Official public data</span></div>
+<p class="muted">Published four-year graduation rates. These are aggregate figures and are never mixed with the fictional school explorer.</p>
+<div class="public-banner"><label class="graph-select public-choose" for="pub-series">View<select id="pub-series"><option value="statewide">Statewide trend · 2022–2025</option><option value="northfield">Northfield High School · 2018 snapshot</option></select></label></div>
+<div id="pub-chart" class="public-rows" aria-label="Four-year graduation rate chart. Choose a row for its source."></div><p class="pub-axis" aria-hidden="true"><span>0%</span><span>100%</span></p>
+<div class="note public-details"><p id="pub-detail" aria-live="polite"></p><a id="pub-source" class="pub-source" target="_blank" rel="noopener noreferrer">View original release ↗</a></div>
+<p class="muted public-caution" id="pub-caution"></p>
+<details><summary>Data table and sources</summary><div class="tablewrap"><table><caption>Rates as originally published. Values are not recomputed.</caption><thead><tr><th scope="col">Reporting area</th><th scope="col">Class</th><th scope="col">Four-year rate</th><th scope="col">Source</th></tr></thead><tbody id="pub-table"></tbody></table></div></details>
+</div></section>
 <section id="pipeline-view" aria-labelledby="pipeline-title" hidden>
 <div class="panel"><p class="kicker">03 / Behind the dashboard</p><h2 id="pipeline-title">Bring old data forward automatically</h2><p class="muted">Proposed AWS architecture, not a connected AWS service. The demo below simulates a release locally.</p>
 <ol class="pipeline">
@@ -233,12 +244,13 @@ function drawChart({metric,years,y,lookup,rates}){
  }
 }
 for(const id of ['metric','year','group','chart-style'])$(id).addEventListener('change',render);
-const views={explore:['explore','explore-btn'],lab:['lab','lab-btn'],pipeline:['pipeline-view','pipeline-btn'],handoff:['handoff','handoff-btn']};
+const views={explore:['explore','explore-btn'],public:['mn-public','public-btn'],lab:['lab','lab-btn'],pipeline:['pipeline-view','pipeline-btn'],handoff:['handoff','handoff-btn']};
 function show(name,focus=false){
  for(const [key,[panel,btn]] of Object.entries(views)){ $(panel).hidden=key!==name;$(btn).setAttribute('aria-pressed',String(key===name));}
  if(focus)$(views[name][1]).focus();
 }
 for(const [name,[_,btn]] of Object.entries(views))$(btn).onclick=()=>show(name);
+if(location.hash==='#mn-public')show('public');
 $('hero-explore').onclick=()=>{show('explore',true);$('main').scrollIntoView({block:'start'});};
 for(const b of document.querySelectorAll('[data-school]'))b.onclick=()=>{focused=b.dataset.school;render();};
 const examples={
@@ -263,6 +275,43 @@ $('run').onclick=()=>{
 $('reset').onclick=()=>{data=sample();$('dataset-label').textContent='Built-in sample';$('metric').value='grad';$('year').replaceChildren();$('group').replaceChildren();render();report('Built-in sample restored.');$('open-preview').hidden=false;};
 $('open-preview').onclick=()=>{show('explore',true);};
 $('csv').value=examples.clean;render();
+const publicRates={
+ statewide:[
+  {area:'Minnesota statewide',year:2022,value:83.6,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/3555af5',source:'Minnesota Department of Education'},
+  {area:'Minnesota statewide',year:2023,value:83.3,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/392e7b7',source:'Minnesota Department of Education'},
+  {area:'Minnesota statewide',year:2024,value:84.2,digits:1,href:'https://content.govdelivery.com/accounts/MNMDE/bulletins/3986df4',source:'Minnesota Department of Education'},
+  {area:'Minnesota statewide',year:2025,value:84.9,digits:1,href:'https://dnr.mn.gov/governor/newsroom/press-releases/?id=1055-738380',source:'Office of the Governor, citing MDE'}
+ ],
+ northfield:[
+  {area:'Northfield High School',year:2018,value:96,digits:0,href:'https://northfieldschools.org/nfldlead/graduation-rates-its-about-supporting-students/',source:'Northfield Public Schools'},
+  {area:'Minnesota statewide',year:2018,value:83,digits:0,href:'https://northfieldschools.org/nfldlead/graduation-rates-its-about-supporting-students/',source:'Northfield Public Schools, citing statewide results'}
+ ]
+};
+function renderPublic(){
+ const mode=$('pub-series').value, list=publicRates[mode], board=$('pub-chart'), table=$('pub-table');
+ board.replaceChildren();table.replaceChildren();
+ const refresh=(r,btn)=>{
+  for(const b of board.querySelectorAll('button'))b.setAttribute('aria-pressed',String(b===btn));
+  $('pub-detail').textContent=r.area+' · Class of '+r.year+' · '+r.value.toFixed(r.digits)+'% graduated within four years.';
+  $('pub-source').href=r.href;$('pub-source').textContent=r.source+' ↗';
+ };
+ let defaultButton;
+ for(const item of list){
+  const row=create('div',board,undefined,{class:'public-row'});
+  const btn=create('button',row,mode==='statewide'?String(item.year):item.area,{type:'button','aria-pressed':false,'aria-label':item.area+', '+item.year+', '+item.value.toFixed(item.digits)+' percent'});
+  const tr=create('tr',table);
+  const bar=create('div',row,undefined,{class:'public-fill','aria-hidden':true});create('span',bar).style.width=item.value+'%';
+  create('strong',row,item.value.toFixed(item.digits)+'%');
+  for(const val of [item.area,item.year,item.value.toFixed(item.digits)+'%'])create('td',tr,val);
+  create('a',create('td',tr),item.source,{class:'pub-source',href:item.href,target:'_blank',rel:'noopener noreferrer'});
+  btn.onclick=()=>refresh(item,btn);
+  if(!defaultButton||mode==='statewide')defaultButton=btn;
+ }
+ defaultButton.click();
+ $('pub-caution').textContent=mode==='statewide'?'Statewide cohorts as reported in their annual releases. This is a curated snapshot, not a live state feed.':'Historical example, not a current school rating. Both 2018 figures are rounded to whole percentages in the district’s release.';
+}
+$('pub-series').addEventListener('change',renderPublic);
+renderPublic();
 const snapshots={baseline:'v1 · 2022–2024',history:'v2 · 2022–2026'};
 let published=snapshots.baseline;
 const eventLog=(title,steps)=>{
