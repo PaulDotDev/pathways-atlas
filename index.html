@@ -20,7 +20,6 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 @media(max-width:750px){.hero-grid{grid-template-columns:1fr;gap:22px}.illustration{max-width:340px;min-height:0;justify-self:center}.hero{padding:36px 0 32px}.pipeline{grid-template-columns:1fr 1fr}}
 @media(max-width:470px){.cards,.school-grid{grid-template-columns:1fr}.tabs button{font-size:.77rem;padding:7px}.hero-tools{gap:9px}.mast .pill{letter-spacing:.06em}.pipeline li{padding:10px}}
 @media(prefers-reduced-motion:no-preference){button,.school{transition:background-color .15s,box-shadow .15s}}
-.compare-audit{margin:0 0 18px;border-top:4px solid #78b9ed}.audit-select{display:grid;gap:4px;font-weight:750;font-size:.82rem;min-width:min(100%,265px)}.compare-audit details p{margin-top:7px}
 </style></head><body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="mast"><div class="wrap"><div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#60bdf0"/><path d="M16 3l2.4 9.2 8.6-4-4 8.6 9 2.2-9.5 1.7 3.7 8-8.4-3.8L16 32l-2.1-8.1-8.9 4 4-8.8L0 16l9.2-2.1-3.7-8.6 8.5 4z" fill="#fff" transform="translate(2 1) scale(.87)"/></svg>Pathways Atlas</div><span class="pill">Synthetic data demo</span></div></header>
@@ -43,14 +42,6 @@ h2{font:650 clamp(1.55rem,3vw,2.35rem)/1.1 Outfit,sans-serif}.panel,.tile{box-sh
 </div><p class="school-msg muted" id="school-focus" aria-live="polite"></p>
 <div class="filter"><label>Outcome<select id="metric"><option value="grad">Four-year graduation</option><option value="college">Fall college enrollment</option></select></label><label>Cohort year<select id="year"></select></label><label>Student group<select id="group"></select></label></div></div>
 <div class="tiles" id="tiles" aria-live="polite"></div>
-<section class="panel compare-audit" aria-labelledby="audit-title">
-<div class="section-head"><div><p class="kicker">A second opinion on the numbers</p><h2 id="audit-title">Can I compare these?</h2></div>
-<label class="audit-select" for="audit-case">Try a scenario<select id="audit-case">
-<option value="match">Same reporting rules</option><option value="definition">One source changes its definition</option><option value="geography">One source reports a district instead</option>
-</select></label></div>
-<p id="audit-verdict" class="note" role="status"></p><p class="muted" id="audit-action"></p>
-<details><summary>See what the check looked at</summary><p class="muted" id="audit-evidence"></p><p class="muted">A passing check means the definitions match in this demo, not that the difference is statistically meaningful. Rates alone do not explain why outcomes differ.</p></details>
-</section>
 <div class="stack"><section class="panel"><div class="section-head"><h2>Outcome trends</h2><span class="label">Fixed scale · 0–100%</span></div><div class="legend" id="legend"></div><svg id="chart" class="chart" viewBox="0 0 760 260" role="group" aria-labelledby="chart-title"><title id="chart-title">School outcome trend</title></svg><p class="tooltip" id="point" aria-live="polite">Focus or tap a point to see its value.</p></section>
 <section class="panel"><div class="section-head"><h2>Data behind the chart</h2></div><div class="tablewrap"><table><caption id="table-caption"></caption><thead><tr><th scope="col">Year</th><th scope="col">School</th><th scope="col">Reported rate</th><th scope="col">Status</th></tr></thead><tbody id="rows"></tbody></table></div><details><summary>Definitions and privacy</summary><p id="definition" class="muted"></p><p class="muted">Rates are calculated from synthetic counts. Cohorts under 10, and cells with fewer than 5 successes or non-successes, are hidden in this demo. The explorer never publishes combined totals or counts. This illustrative rule is not production disclosure control.</p></details></section></div>
 </section>
@@ -137,14 +128,6 @@ function options(sel,values,preferred){
  sel.replaceChildren();for(const v of values)create('option',sel,String(v),{value:v});
  if(values.map(String).includes(String(preferred)))sel.value=preferred;
 }
-function compareCheck(a,b){
- if(!a.row||!b.row)return {ok:false,why:'One school has no result for this selection.',next:'Choose a year and group available for both schools.'};
- if(a.rate===null||b.rate===null)return {ok:false,why:'At least one result is suppressed.',next:'Try a broader group. The dashboard will not estimate a hidden rate or reveal it through a difference.'};
- if(!a.meta||!b.meta)return {ok:false,why:'The CSV does not establish how both rates were calculated.',next:'Verify cohort definition, observation window, and reporting level with the source owner before reporting a gap.'};
- if(a.meta.level!==b.meta.level)return {ok:false,why:'One release covers a whole district; the other covers one school.',next:'Request a school-level release or compare both at district level.'};
- if(a.meta.window!==b.meta.window||a.meta.cohort!==b.meta.cohort)return {ok:false,why:'The releases use different reporting windows or student populations.',next:'Select releases with matching definitions. Do not subtract these rates.'};
- return {ok:true,why:'The reporting level, student population definition, and observation window match.',next:'Report the difference in percentage points, alongside the selected year and group.'};
-}
 function render(){
  const metric=$('metric').value;
  const slice=data.filter(r=>r.indicator===metric);
@@ -165,20 +148,8 @@ function render(){
   create('p',box,label,{class:'kicker'});create('strong',box,value);create('p',box,detail,{class:'muted'});
  }
  for(const [i,c] of places.entries())tile(c,fmt(rates[i]),y?y+' cohort · '+status(lookup(c,y)):'No data for this outcome');
- const mode=$('audit-case').value, builtIn=$('dataset-label').textContent==='Built-in sample';
- const base={level:'School',cohort:metric==='grad'?'Adjusted ninth-grade cohort':'High school graduates',window:metric==='grad'?'Within four years':'Fall after graduation'};
- const alt={...base};
- if(mode==='definition')alt.window=metric==='grad'?'Within five years':'Within two years';
- if(mode==='geography')alt.level='District';
- const entries=places.map((c,i)=>({row:lookup(c,y),rate:rates[i],meta:builtIn?(i?alt:base):null}));
- const audit=compareCheck(...entries);
- const gap=audit.ok?rates[0]-rates[1]:null;
- tile('Difference',gap===null?'—':Math.abs(gap).toFixed(1)+' pp',gap===null?'See comparison check below':Math.abs(gap)<.05?'Same reported rate':(gap>0?places[0]:places[1])+' higher');
- $('audit-verdict').className='note '+(audit.ok?'good':'warn bad');
- $('audit-verdict').textContent=(audit.ok?'Comparable for this measure. ':'Gap withheld. ')+audit.why;
- $('audit-action').textContent=audit.next;
- $('audit-evidence').textContent=builtIn?entries.map((e,i)=>places[i]+': '+[e.meta.level,e.meta.cohort,e.meta.window].join(' / ')).join(' • ')+'. Scenario changes source metadata only; sample rates stay fixed.':'Imported rows contain counts only. Source-level definitions are not inferred from the indicator name.';
- $('audit-case').disabled=!builtIn;
+ const gap=rates.includes(null)?null:rates[0]-rates[1];
+ tile('Difference',gap===null?'—':Math.abs(gap).toFixed(1)+' pp',gap===null?'Both rates must be reportable':Math.abs(gap)<.05?'Same reported rate':(gap>0?places[0]:places[1])+' higher');
  const rows=$('rows');rows.replaceChildren();
  $('table-caption').textContent=years.length?(metricNames[metric]+' · '+group+' · selected year '+y):'No rows for this outcome in the current release.';
  for(const year of years.slice().reverse())for(const c of places){
@@ -213,7 +184,7 @@ function render(){
   });
  });
 }
-for(const id of ['metric','year','group','audit-case'])$(id).addEventListener('change',render);
+for(const id of ['metric','year','group'])$(id).addEventListener('change',render);
 const views={explore:['explore','explore-btn'],lab:['lab','lab-btn'],pipeline:['pipeline-view','pipeline-btn'],handoff:['handoff','handoff-btn']};
 function show(name,focus=false){
  for(const [key,[panel,btn]] of Object.entries(views)){ $(panel).hidden=key!==name;$(btn).setAttribute('aria-pressed',String(key===name));}
@@ -241,7 +212,7 @@ $('run').onclick=()=>{
  $('dataset-label').textContent='Local test release';$('metric').value=records[0].indicator;render();
  report('Release passed: '+records.length+' row(s), '+n+' suppressed.');$('open-preview').hidden=false;
 };
-$('reset').onclick=()=>{data=sample();$('dataset-label').textContent='Built-in sample';$('metric').value='grad';$('audit-case').value='match';$('year').replaceChildren();$('group').replaceChildren();render();report('Built-in sample restored.');$('open-preview').hidden=false;};
+$('reset').onclick=()=>{data=sample();$('dataset-label').textContent='Built-in sample';$('metric').value='grad';$('year').replaceChildren();$('group').replaceChildren();render();report('Built-in sample restored.');$('open-preview').hidden=false;};
 $('open-preview').onclick=()=>{show('explore',true);};
 $('csv').value=examples.clean;render();
 const snapshots={baseline:'v1 · 2022–2024',history:'v2 · 2022–2026'};
