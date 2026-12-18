@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "1.0.0",
+  "indicators": [
+    {
+      "id": "preK",
+      "stage": "Early childhood",
+      "name": "Public pre-K participation",
+      "steward": "DCYF / ECLDS",
+      "source": "https://dcyf.mn.gov/ecids",
+      "numerator": "Seats allocated through Voluntary Pre-K in the published fiscal year",
+      "denominator": "Not applicable: this is a seat count, not a participation rate",
+      "window": "Program or academic year; confirm eligibility, program type and geography before comparing",
+      "refresh": "Check each program year; regional cuts may need agency approval",
+      "note": "Allocated seats do not imply enrollment or kindergarten readiness. Those require separately defined observations.",
+      "unit": "seats"
+    },
+    {
+      "id": "ready",
+      "stage": "Early childhood",
+      "name": "Kindergarten readiness",
+      "steward": "DCYF / ECLDS",
+      "source": "https://dcyf.mn.gov/ecids",
+      "numerator": "Children meeting the readiness definition selected by EPC and the source owner",
+      "denominator": "Children with a valid measure in the chosen intake set",
+      "window": "Kindergarten entry; measure instrument and coverage to be confirmed",
+      "refresh": "Source and reporting cycle to be confirmed",
+      "note": "No approved statewide sample is loaded. Pre-K seats are not a proxy measure for readiness.",
+      "unit": "%"
+    },
+    {
+      "id": "read3",
+      "stage": "K–12 foundations",
+      "name": "Grade 3 reading proficiency",
+      "steward": "MDE",
+      "source": "https://rc.education.mn.gov/",
+      "numerator": "Third-grade students scoring meets or exceeds the standard on the published reading assessment",
+      "denominator": "Third-grade students with valid scores for the same assessment and reporting year",
+      "window": "Assessment year and version",
+      "refresh": "Annual assessment release",
+      "note": "Do not combine MCA proficiency with READ Act screening rates. New standards or assessment versions can break trend comparability.",
+      "unit": "%"
+    },
+    {
+      "id": "attendance",
+      "stage": "K–12 foundations",
+      "name": "Consistent attendance",
+      "steward": "MDE",
+      "source": "https://content.govdelivery.com/accounts/MNMDE/bulletins/42d0cae",
+      "numerator": "Students attending more than 90% of enrolled days, as worded in the cited release",
+      "denominator": "Students eligible for that accountability measure in the same period",
+      "window": "Published accountability release; underlying cohort to be verified before comparing",
+      "refresh": "Check annual MDE accountability releases",
+      "note": "The 2026 release describes the value as a lower bound (at least 76.5%), not a newly calculated point estimate.",
+      "unit": "%"
+    },
+    {
+      "id": "grad",
+      "stage": "High school completion",
+      "name": "Four-year graduation",
+      "steward": "MDE",
+      "source": "https://rc.education.mn.gov/",
+      "numerator": "Students in the adjusted cohort earning a qualifying diploma within four years",
+      "denominator": "Adjusted first-time ninth-grade cohort, with documented transfers in and eligible removals",
+      "window": "Four years from first entering ninth grade",
+      "refresh": "Annual release; the Class of 2025 was reported in April 2026",
+      "note": "Retain the publisher’s rounding and suppression flags. Do not combine rates across schools without approved counts and boundaries.",
+      "unit": "%"
+    },
+    {
+      "id": "college16",
+      "stage": "Postsecondary & career",
+      "name": "College enrollment within 16 months",
+      "steward": "OHE / SLEDS",
+      "source": "https://sleds.mn.gov/",
+      "numerator": "High school graduates who enroll in eligible postsecondary education within 16 months",
+      "denominator": "High school graduates in the approved cohort and coverage definition",
+      "window": "Full 16 months after high school graduation",
+      "refresh": "Confirm SLEDS source and completeness after the observation window",
+      "note": "First-fall and two-year enrollment are different measures; do not relabel one as 16 months.",
+      "unit": "%"
+    },
+    {
+      "id": "dev",
+      "stage": "Postsecondary & career",
+      "name": "Developmental education enrollment",
+      "steward": "OHE / SLEDS",
+      "source": "https://www.lrl.mn.gov/docs/2026/mandated/261169.pdf#page=5",
+      "numerator": "Eligible Minnesota public high school graduates taking a developmental course at a covered Minnesota institution within two years",
+      "denominator": "Cohort graduates enrolled at covered Minnesota postsecondary institutions that offer developmental coursework (see source methodology)",
+      "window": "Up to two years after high school graduation; partial cohorts are not used",
+      "refresh": "Use a complete observation window before comparison",
+      "note": "The 2025-data report has complete two-year coverage for 2021 and 2022. Later cohorts in that report are incomplete and excluded.",
+      "unit": "%"
+    }
+  ]
+}
