@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pathways Atlas observations",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "observations"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": "1.0.0"
+    },
+    "observations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "indicator",
+          "geography",
+          "period",
+          "group",
+          "scope",
+          "value",
+          "status",
+          "release",
+          "source",
+          "benchmark"
+        ],
+        "properties": {
+          "indicator": {
+            "type": "string"
+          },
+          "geography": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "group": {
+            "type": "string"
+          },
+          "scope": {
+            "type": "string"
+          },
+          "value": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 1000000000
+          },
+          "status": {
+            "enum": [
+              "verified_published",
+              "illustrative_prototype",
+              "suppressed",
+              "pending_agency_pull"
+            ]
+          },
+          "release": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          },
+          "benchmark": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}
