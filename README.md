@@ -1,7 +1,5 @@
 # Pathways Atlas
 
-Independent, synthetic-only cradle-to-career concept. The public [demo](https://pauldotdev.github.io/pathways-atlas/) has four views: school comparisons, a local CSV validation lab, an AWS migration simulator, and an EPC pilot and handoff guide. No real student records, credentials, telemetry, or live AWS connections are included.
+[Live dashboard](https://pauldotdev.github.io/pathways-atlas/) with official, aggregate Minnesota graduation data. View statewide four-year graduation rates for the classes of 2022–2025 or the district-published 2018 Northfield High School snapshot. The latter is historical, not a current rating. Published source links and an accessible table accompany the charts.
 
-Northfield High School and Rochester John Marshall High School are proposed pilot candidates, not participating schools. All values shown apply to fictional school labels only. Production data must be approved and disclosure-controlled upstream, including secondary suppression. The demo deliberately does not reproduce production disclosure controls.
-
-Run locally by opening `index.html`. The site is self-contained; the Manrope and Outfit web fonts are embedded with accompanying SIL Open Font License notices. The production flow described is proposed, not provisioned: EventBridge → S3 → Step Functions/Python → RDS PostgreSQL → read-only API. Use the handoff section to download a sample CSV and operational checklist.
+The current site has no synthetic explorer, data lab, or AWS simulator. It contains no student records, telemetry, credentials, or live data feeds. The earlier prototype remains in repository history. Local preview: open `index.html`. Embedded Manrope and Outfit fonts are included with SIL Open Font License notices.
