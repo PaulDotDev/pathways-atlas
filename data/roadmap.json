@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "roadmap": [
+    {
+      "name": "Eighth-grade mathematics",
+      "phase": "Phase 2",
+      "context": "Related to the coalition’s K–12 goals under §124D.99; use published grade-eight mathematics assessment data.",
+      "contextUrl": "https://www.revisor.mn.gov/statutes/cite/124D.99",
+      "steward": "MDE",
+      "source": "https://rc.education.mn.gov/",
+      "availability": "Public assessment reports; selected geography and test versions not yet checked.",
+      "reason": "First complete the reporting definitions and geography mapping for the pilot."
+    },
+    {
+      "name": "Credentials and workforce wages",
+      "phase": "Phase 2–3",
+      "context": "Postsecondary and career outcomes support the coalition’s educational and economic mobility work under §124D.99.",
+      "contextUrl": "https://www.revisor.mn.gov/statutes/cite/124D.99",
+      "steward": "OHE / SLEDS / DEED",
+      "source": "https://sleds.mn.gov/",
+      "availability": "Public summaries may be available; tailored cohorts or secure linking may need approval.",
+      "reason": "Distinguish credential type, follow-up window, wage coverage, and small cells before showing comparisons."
+    },
+    {
+      "name": "Personal finance / financial literacy",
+      "phase": "Phase 2–3",
+      "context": "§120B.024 sets a personal finance credit requirement for cohorts beginning ninth grade in 2024–25 or later.",
+      "contextUrl": "https://www.revisor.mn.gov/statutes/cite/120B.024",
+      "steward": "MDE and school districts",
+      "source": "https://education.mn.gov/MDE/dse/gradreq/personal/",
+      "availability": "Course requirement published; a comparable completion dataset is not loaded.",
+      "reason": "Wait for an agreed course-completion field and suitable cohorts. Do not substitute a survey of financial knowledge."
+    },
+    {
+      "name": "Civic readiness and comprehensive achievement",
+      "phase": "Phase 3",
+      "context": "Minnesota’s comprehensive achievement and civic readiness framework guides local planning and reporting.",
+      "contextUrl": "https://www.revisor.mn.gov/statutes/cite/120B.11",
+      "steward": "MDE and school districts",
+      "source": "https://education.mn.gov/mde/dse/wbwf/",
+      "availability": "Public planning guidance is available; no common civic readiness outcome has been verified here.",
+      "reason": "Agree on measurable outcomes and comparability before a cross-community release."
+    }
+  ]
+}
